@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Хвост трубой: груминг собак и кошек в Куркино</title>
-<meta name="description" content="Небольшой груминг-салон в Куркино, ул. Воротынская, 12. Стрижём и моем собак и кошек, триммингуем терьеров. Цены по размеру собаки. Запись по телефону +7 963 647-00-52.">
-<meta property="og:title" content="Хвост трубой: груминг в Куркино">
-<meta property="og:description" content="Стрижка и мытьё собак и кошек. Москва, ул. Воротынская, 12.">
+<title>Хвост трубой: груминг собак и кошек на Покровке</title>
+<meta name="description" content="Небольшой груминг-салон в центре Москвы, ул. Покровка, 17, у метро Чистые пруды. Стрижём и моем собак и кошек, можем забрать питомца и привезти обратно. Запись по телефону +7 963 647-00-52.">
+<meta property="og:title" content="Хвост трубой: груминг на Покровке">
+<meta property="og:description" content="Стрижка и мытьё собак и кошек. Москва, ул. Покровка, 17. Заберём и привезём обратно.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%231B1B1B'/%3E%3Ctext x='18' y='26' font-size='22' text-anchor='middle' fill='%23F3C744' font-family='Georgia'%3EХ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,6 +79,11 @@ label{display:grid;gap:4px;font-size:15px;font-weight:600}
 input,select,textarea{font:inherit;font-weight:400;padding:11px 12px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:0}
 form .btn{justify-self:start}
 .small{font-size:13px;color:#4A4430}
+label.check{display:flex;gap:10px;align-items:center;font-weight:400}
+label.check input{width:20px;height:20px;padding:0;accent-color:var(--ink)}
+.taxi{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.taxi ol{padding-left:22px;margin:0}
+.taxi li{margin-bottom:10px}
 
 footer{padding-top:36px;padding-bottom:40px;font-size:15px;border-top:1px solid var(--line)}
 footer .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -86,7 +91,7 @@ footer b{display:block;margin-bottom:2px}
 .edu{grid-column:1/-1;color:var(--muted);font-size:13px;margin-top:8px}
 
 @media (max-width:760px){
-  .hero,.prices,.book-grid,.team,footer .wrap{grid-template-columns:1fr}
+  .hero,.taxi,.prices,.book-grid,.team,footer .wrap{grid-template-columns:1fr}
   .hero{padding-top:28px;gap:28px}
   .reviews{columns:1}
   .top nav{order:3;width:100%}
@@ -100,6 +105,7 @@ footer b{display:block;margin-bottom:2px}
     <a href="#" class="logo">Хвост трубой</a>
     <nav>
       <a href="#prices">Цены</a>
+      <a href="#taxi">Заберём сами</a>
       <a href="#team">Мастера</a>
       <a href="#reviews">Отзывы</a>
       <a href="#faq">Вопросы</a>
@@ -112,12 +118,13 @@ footer b{display:block;margin-bottom:2px}
 <main>
 <div class="wrap hero">
   <div>
-    <h1>Груминг в Куркино, <mark>в пяти минутах</mark> от&nbsp;дома</h1>
-    <p class="lead">Нас трое, и мы работаем в небольшом салоне на Воротынской. Одновременно у нас максимум два питомца, поэтому никто не сидит в клетке и не лает на соседей по очереди.</p>
+    <h1>Груминг на Покровке. <mark>Можем сами забрать</mark> собаку</h1>
+    <p class="lead">Нас трое, и мы работаем в небольшом салоне на Покровке, семь минут пешком от Чистых прудов. Одновременно у нас максимум два питомца, поэтому никто не сидит в клетке и не лает на соседей по очереди.</p>
     <ul>
       <li>Стрижём собак любых пород и кошек</li>
       <li>Терьеров триммингуем руками, а не машинкой</li>
       <li>Если собака боится, делаем в два захода, второй бесплатно</li>
+      <li>Нет времени ехать? Заберём питомца из дома и привезём обратно</li>
     </ul>
     <div class="actions">
       <a href="#book" class="btn">Записаться</a>
@@ -174,6 +181,29 @@ footer b{display:block;margin-bottom:2px}
   </div>
 </section>
 
+<section id="taxi">
+  <div class="wrap">
+    <h2>Заберём и привезём обратно</h2>
+    <p class="sub">Для тех, кто на работе, без машины или просто не хочет искать парковку в центре. Возим в своей машине, в переноске или на заднем сиденье с ремнём для собак.</p>
+    <div class="taxi">
+      <ol>
+        <li>При записи отметьте галочку «забрать и привезти» или скажите по телефону.</li>
+        <li>Водитель позвонит за 20 минут и заберёт питомца у двери. Можно передать консьержу.</li>
+        <li>После стрижки пришлём фото и привезём обратно в то же место.</li>
+      </ol>
+      <table>
+        <caption>Сколько стоит, туда и обратно</caption>
+        <tbody>
+          <tr><td>Внутри Садового кольца</td><td class="num">900</td></tr>
+          <tr><td>До Третьего транспортного</td><td class="num">1 400</td></tr>
+          <tr><td>До МКАД</td><td class="num">2 200</td></tr>
+          <tr><td>За МКАД<small>посчитаем по адресу</small></td><td class="num">по договорённости</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 <section id="team">
   <div class="wrap">
     <h2>Кто стрижёт</h2>
@@ -205,7 +235,7 @@ footer b{display:block;margin-bottom:2px}
       <blockquote><p>Водим шпица к Ольге уже второй год. Раньше после стрижки он сутки прятался под диваном, тут выходит нормальный. Минус один: записываться надо за неделю, иначе мест нет.</p><cite>Марина, шпиц Бублик</cite></blockquote>
       <blockquote><p>Наталья первая, кто сказал, что моего шнауцера надо триммингом, а не машинкой. Через полгода шерсть стала как должна быть. Дороже, но оно того стоит.</p><cite>Алексей</cite></blockquote>
       <blockquote><p>Кошка с колтунами по всему животу, в двух местах отказали. Здесь постригли, без наркоза, за полтора часа. Кошка жива, мастер тоже.</p><cite>Екатерина</cite></blockquote>
-      <blockquote><p>Нормально, но парковки у дома почти нет, вечером встал во дворе соседнего.</p><cite>Игорь, хаски</cite></blockquote>
+      <blockquote><p>Парковка в центре, сами понимаете, платная и всегда занята. Во второй раз просто заказали, чтобы хаски забрали из дома. Привезли чистого и даже не мокрого.</p><cite>Игорь, хаски</cite></blockquote>
     </div>
   </div>
 </section>
@@ -222,6 +252,8 @@ footer b{display:block;margin-bottom:2px}
       <dd>Да, но предупредите заранее. Обычно это собаки, которых когда-то неудачно стригли, и с ними просто нужно больше времени.</dd>
       <dt>А если порежете?</dt>
       <dd>Случается редко, обычно на когтях. Кровь останавливаем сразу, вам скажем честно и возьмём за услугу половину.</dd>
+      <dt>Собака поедет одна, без меня?</dt>
+      <dd>Да, большинство собак переносят дорогу спокойно. Если ваша боится машины, лучше привезите её сами в первый раз, а дальше посмотрим.</dd>
     </dl>
   </div>
 </section>
@@ -240,6 +272,7 @@ footer b{display:block;margin-bottom:2px}
       <label>Телефон<input type="tel" name="Телефон" required></label>
       <label>Кто придёт<select name="Питомец"><option>Собака</option><option>Кошка</option></select></label>
       <label>Порода и примерный вес<input type="text" name="Порода и вес" placeholder="например, шпиц, 3 кг"></label>
+      <label class="check"><input type="checkbox" name="Забрать и привезти" value="да"> Заберите питомца из дома и привезите обратно</label>
       <button type="submit" class="btn">Отправить</button>
       <p class="small">Отправляя форму, вы соглашаетесь на обработку персональных данных.</p>
     </form>
@@ -249,10 +282,10 @@ footer b{display:block;margin-bottom:2px}
 
 <footer id="contacts">
   <div class="wrap">
-    <div><b>Адрес</b>Москва, Куркино, ул. Воротынская, 12. Вход со двора.</div>
+    <div><b>Адрес</b>Москва, ул. Покровка, 17, вход со двора. Метро Чистые пруды или Китай-город.</div>
     <div><b>Работаем</b>Каждый день с 10:00 до 21:00, последняя запись в 19:00</div>
     <div><b>Связь</b><a href="tel:+79636470052">+7 963 647-00-52</a><br><a href="mailto:hvosttruboi@info.ru">hvosttruboi@info.ru</a></div>
-    <p class="edu">Учебный проект. Мастера и отзывы вымышлены.</p>
+    <p class="edu">Учебный проект. Адрес, мастера и отзывы вымышлены.</p>
   </div>
 </footer>
 
