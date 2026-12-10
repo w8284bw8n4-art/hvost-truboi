@@ -23,7 +23,7 @@
   --shadow:0 10px 40px rgba(36,57,60,.08);
 }
 html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{margin:0;background:#fff;color:var(--ink);font-family:Comfortaa,system-ui,sans-serif;font-size:16px;line-height:1.6}
+body{overflow-x:hidden;margin:0;background:#fff;color:var(--ink);font-family:Comfortaa,system-ui,sans-serif;font-size:16px;line-height:1.6}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 a[href^="tel:"]{white-space:nowrap}
@@ -217,7 +217,8 @@ footer .title{color:var(--peach)}
   .top .bar,.mnav.open{width:calc(100% - 32px)}
   .top .bar{height:58px;padding:0 8px 0 16px;gap:10px}
   .logo{font-size:17px}
-  .top .btn{padding:10px 14px}
+  .top .btn{display:none}
+  .ring{display:none}
   .hero{padding-top:80px}
   .hero-card{border-radius:28px;height:74vh;min-height:460px}
   .branch .txt,form{padding:28px 22px}
