@@ -116,10 +116,12 @@ section{padding:70px 0}
 .sbar .cost{font-family:Comfortaa,sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
 
 /* мастера */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.team-lede{font-size:19px;color:var(--muted);max-width:720px;margin:-12px 0 30px}
+.team-more{margin-top:26px;text-align:center}
 .master{border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 6px 30px rgba(31,43,42,.07)}
 .master img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
-.master .b{padding:24px 26px 28px}
+.master .b{padding:20px 22px 24px}
 .master h3{font-size:22px;color:var(--teal)}
 .master .since{font-size:14px;color:var(--muted);margin:4px 0 10px}
 .master p{font-size:16px;color:var(--muted)}
@@ -166,6 +168,7 @@ footer a{color:var(--muted)}
 .credits{max-width:760px;line-height:1.7}
 
 @media (max-width:1000px){.top nav{display:none}}
+@media (max-width:1000px){.team{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){
   section{padding:50px 0}
   .promo,.about,.why,.pets,.price-cols,.team,.reviews,.book{grid-template-columns:1fr}
@@ -214,7 +217,7 @@ footer a{color:var(--muted)}
     <div class="hero-card">
       <img src="images/pom-towel.jpg" width="1000" height="667" alt="Шпиц в розовом полотенце после мытья" fetchpriority="high">
       <div class="hero-text">
-        <h1>груминг<br>без суеты</h1>
+        <h1>груминг<br>начинается здесь</h1>
         <div class="actions"><a href="#prices" class="btn glass">цены</a><a href="#book" class="btn light">записаться</a></div>
       </div>
     </div>
@@ -238,9 +241,9 @@ footer a{color:var(--muted)}
   <div class="wrap about">
     <div class="reveal">
       <h2 class="title">о нас</h2>
-      <p><b>«Хвост трубой» — небольшой груминг-салон в центре Москвы.</b> Стрижём собак и кошек, держим маленькую гостиницу и детский сад.</p>
-      <p>В зале всегда один питомец, поэтому никто не ждёт в клетке и не нервничает из-за соседей. Мастер работает спокойно и без спешки.</p>
-      <div class="facts"><div><b>1</b><span>питомец за раз</span></div><div><b>3</b><span>мастера</span></div><div><b>10–21</b><span>каждый день</span></div></div>
+      <p><b>«Хвост трубой» — груминг-салон в центре Москвы с большой командой мастеров.</b> Стрижём собак и кошек, держим гостиницу и детский сад.</p>
+      <p>Мастеров много, поэтому запись почти всегда есть на ближайшие дни. При этом у каждого свой стол и один питомец за раз: никто не ждёт в клетке и не нервничает из-за соседей.</p>
+      <div class="facts"><div><b>1</b><span>питомец за раз</span></div><div><b>12</b><span>мастеров</span></div><div><b>10–21</b><span>каждый день</span></div></div>
     </div>
     <div class="about-photo reveal"><img src="images/brushing.jpg" alt="Мастер расчёсывает белого шпица" loading="lazy"></div>
   </div>
@@ -320,11 +323,18 @@ footer a{color:var(--muted)}
 <section id="team" class="soft">
   <div class="wrap">
     <h2 class="title reveal">наши мастера</h2>
+    <p class="team-lede reveal">В команде 12 мастеров. Каждый сильнее всего в своих породах, поэтому при записи мы подберём того, кто лучше знает вашего питомца.</p>
     <div class="team">
-      <div class="master reveal"><img src="images/hero-poodle.jpg" alt="Белый пудель после стрижки" loading="lazy" style="object-position:55% 40%"><div class="b"><h3>ольга</h3><div class="since">стрижёт с 2016 года</div><p>Шпицы, пудели, бишоны. Находит подход к тем, кто не даёт трогать лапы.</p></div></div>
-      <div class="master reveal"><img src="images/golden.jpg" alt="Золотистый пёс" loading="lazy"><div class="b"><h3>наталья</h3><div class="since">тримминг с 2019 года</div><p>Шнауцеры, терьеры, дудлы. Жёсткую шерсть выщипывает руками.</p></div></div>
-      <div class="master reveal"><img src="images/cocker-dryer.jpg" alt="Спаниеля сушат феном" loading="lazy" style="object-position:50% 30%"><div class="b"><h3>дмитрий</h3><div class="since">с 2021 года</div><p>Крупные собаки и кошки. Он же водит наше зоотакси.</p></div></div>
+      <div class="master reveal"><img src="images/hero-poodle.jpg" alt="Белый пудель после стрижки" loading="lazy" style="object-position:55% 40%"><div class="b"><h3>ольга</h3><div class="since">старший мастер, с 2016 года</div><p>Шпицы, пудели, бишоны. Учит новых мастеров.</p></div></div>
+      <div class="master reveal"><img src="images/golden.jpg" alt="Золотистый пёс" loading="lazy" style="object-position:50% 50%"><div class="b"><h3>наталья</h3><div class="since">тримминг, с 2019 года</div><p>Шнауцеры, терьеры, дудлы. Жёсткую шерсть щиплет руками.</p></div></div>
+      <div class="master reveal"><img src="images/cocker-dryer.jpg" alt="Спаниеля сушат феном" loading="lazy" style="object-position:50% 30%"><div class="b"><h3>дмитрий</h3><div class="since">крупные породы, с 2021 года</div><p>Хаски, лабрадоры, овчарки. Вычёсывает подшёрсток.</p></div></div>
+      <div class="master reveal"><img src="images/cat.jpg" alt="Мастер расчёсывает кошку" loading="lazy" style="object-position:40% 50%"><div class="b"><h3>анна</h3><div class="since">фелинолог, с 2018 года</div><p>Только кошки. Мейн-куны, персы, британцы.</p></div></div>
+      <div class="master reveal"><img src="images/brushing.jpg" alt="Мастер расчёсывает шпица" loading="lazy" style="object-position:50% 50%"><div class="b"><h3>ксения</h3><div class="since">с 2020 года</div><p>Шпицы и померанцы. Стрижки «под мишку».</p></div></div>
+      <div class="master reveal"><img src="images/scissors.jpg" alt="Стрижка белой собачки" loading="lazy" style="object-position:50% 50%"><div class="b"><h3>марина</h3><div class="since">креативный груминг, с 2017 года</div><p>Йорки, мальтипу, ши-тцу. Выставочные стрижки.</p></div></div>
+      <div class="master reveal"><img src="images/white-face.jpg" alt="Белая пушистая собака" loading="lazy" style="object-position:50% 40%"><div class="b"><h3>егор</h3><div class="since">с 2022 года</div><p>Самоеды и пушистые породы. Терпеливо разбирает колтуны.</p></div></div>
+      <div class="master reveal"><img src="images/pom-towel.jpg" alt="Шпиц в полотенце" loading="lazy" style="object-position:55% 40%"><div class="b"><h3>вера</h3><div class="since">мытьё и SPA, с 2021 года</div><p>Уходовая косметика, маски для шерсти, щенки до года.</p></div></div>
     </div>
+    <div class="team-more reveal"><a href="#book" class="btn">подобрать мастера</a></div>
   </div>
 </section>
 
