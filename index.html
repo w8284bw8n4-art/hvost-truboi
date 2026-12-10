@@ -201,6 +201,60 @@ footer .title{color:var(--peach)}
 .credits{font-size:11px;opacity:.7;max-width:760px;line-height:1.7}
 .credits a{color:#fff}
 
+/* ---------- живые детали ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(60%)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
+@keyframes shine{from{transform:translateX(-120%) skewX(-20deg)}to{transform:translateX(320%) skewX(-20deg)}}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.15s}
+.hero .actions{animation:rise 1s .35s cubic-bezier(.2,.7,.2,1) both}
+.hero-card img{will-change:transform}
+.ring{animation:floaty 6s ease-in-out infinite}
+.lcard::before{animation:spin 30s linear infinite;border-right-color:#e3ecec}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-120%) skewX(-20deg)}
+.btn:hover::after{animation:shine .8s ease}
+.open-now{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);white-space:nowrap}
+.open-now i{width:7px;height:7px;border-radius:50%;background:#3cb371;animation:blink 1.6s infinite}
+.open-now.closed i{background:#d9534f;animation:none}
+.ticker{background:var(--grad);color:#fff;overflow:hidden;margin-top:28px;border-radius:20px;transform:rotate(-1deg);box-shadow:var(--shadow)}
+.ticker .track{display:flex;width:max-content;animation:ticker 32s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.ticker span{padding:16px 22px;font-size:17px;white-space:nowrap;display:flex;align-items:center;gap:22px}
+.ticker span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--peach)}
+.lcard,.master,.pet,.plist,.fcard{transition:transform .35s ease,box-shadow .35s ease}
+.lcard:hover,.master:hover,.plist:hover{transform:translateY(-6px);box-shadow:0 18px 50px rgba(36,57,60,.14)}
+.lcard:hover .ico svg{animation:wiggle .6s ease}
+.master img{transition:transform .8s ease}
+.master{position:relative}
+.master:hover img{transform:scale(1.06)}
+.master .imgbox{overflow:hidden}
+.pet:hover .arr{transform:translateX(4px)}
+.pet .arr{transition:transform .3s}
+.strip{transition:transform .3s ease,box-shadow .3s}
+.strip:hover{transform:translateX(6px);box-shadow:0 14px 40px rgba(36,57,60,.18)}
+.strip:hover .si svg{animation:wiggle .6s ease}
+.fcard:hover{transform:translateY(-4px);background:rgba(255,255,255,.12)}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin:28px 0 0;position:relative;z-index:1}
+.stats b{display:block;font-size:38px;color:var(--teal);line-height:1.1}
+.stats span{font-size:12px;color:var(--muted)}
+.gal figure{cursor:zoom-in;transition:transform .35s ease}
+.gal figure:hover{transform:translateY(-6px)}
+.gal img{transition:transform .8s ease}
+.gal figure:hover img{transform:scale(1.06)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(20,32,34,.85);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:24px}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:min(92vw,900px);max-height:86vh;border-radius:24px;transform:scale(.92);transition:transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.lb.on img{transform:none}
+.lb button{position:absolute;top:20px;right:20px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--teal);font-size:24px;cursor:pointer}
+.paw{position:fixed;z-index:60;pointer-events:none;width:18px;height:18px;opacity:.5;transition:opacity 1s ease,transform 1s ease}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
 /* ---------- адаптив ---------- */
 @media (max-width:1100px){.top nav{display:none}.burger{display:grid}.top .bar{padding-left:20px}.logo{margin-right:auto}
   .mnav.open{display:grid;position:absolute;top:72px;left:0;right:0;margin:0 auto;width:calc(100% - 56px);max-width:1240px;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:12px;gap:2px;pointer-events:auto}
@@ -233,7 +287,8 @@ footer .title{color:var(--peach)}
   .gal figure{flex-basis:70%}
   .map{height:280px}
 }
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-card img{transform:none;transition:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.reveal{opacity:1;transform:none;transition:none}.hero-card img{transform:none!important;transition:none}.paw{display:none}}
+@media (max-width:560px){.open-now{display:none}.stats{gap:22px}.stats b{font-size:30px}.ticker span{font-size:15px;padding:13px 18px}}
 </style>
 </head>
 <body>
@@ -241,6 +296,7 @@ footer .title{color:var(--peach)}
 <header class="top">
   <div class="bar">
     <a href="#" class="logo"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#4b7378"/><g fill="#fff"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></g></svg>хвост трубой</a>
+    <span class="open-now" id="openNow"><i></i><em style="font-style:normal">открыто</em></span>
     <nav>
       <a href="#services">услуги</a>
       <a href="#about">о нас</a>
@@ -265,12 +321,17 @@ footer .title{color:var(--peach)}
     <div class="hero-card" id="heroCard">
       <img src="images/pom-towel.jpg" width="1000" height="667" alt="Шпиц в розовом полотенце после мытья" fetchpriority="high">
       <div class="hero-bottom">
-        <h1>груминг<br>начинается здесь</h1>
+        <h1><span class="ln"><span>груминг</span></span><span class="ln"><span>начинается здесь</span></span></h1>
         <div class="actions"><a href="#prices" class="btn glass">цены</a><a href="#book" class="btn glass">записаться</a></div>
       </div>
     </div>
   </div>
 </section>
+
+<div class="wrap"><div class="ticker" aria-hidden="true"><div class="track">
+  <span>стрижка</span><span>мытьё и сушка</span><span>тримминг</span><span>кошачий груминг</span><span>гостиница</span><span>детский сад</span><span>зоотакси</span><span>камера онлайн</span><span>3 дня на правки</span>
+  <span>стрижка</span><span>мытьё и сушка</span><span>тримминг</span><span>кошачий груминг</span><span>гостиница</span><span>детский сад</span><span>зоотакси</span><span>камера онлайн</span><span>3 дня на правки</span>
+</div></div></div>
 
 <section style="padding-top:34px">
   <div class="wrap">
@@ -293,6 +354,7 @@ footer .title{color:var(--peach)}
       <h2 class="title">о нас</h2>
       <p>«Хвост трубой» — груминг-салон в центре Москвы. Мы стрижём собак и кошек, держим гостиницу и детский сад, сами забираем питомцев из дома и привозим обратно. В команде 12 мастеров, и каждый лучше всего знает свои породы.</p>
       <div class="quote">Хвост трубой — это когда питомец после салона бежит домой довольный, а не прячется под диван. Ради этого мы и работаем.</div>
+      <div class="stats"><div><b data-count="12">0</b><span>мастеров</span></div><div><b data-count="8">0</b><span>лет работаем</span></div><div><b data-count="4800" data-plus="+">0</b><span>довольных хвостов</span></div></div>
     </div>
     <div class="collage reveal">
       <div class="big"><img src="images/play.jpg" alt="Две собаки играют с мячом" loading="lazy"></div>
@@ -312,12 +374,12 @@ footer .title{color:var(--peach)}
         <h3>наша прозрачность</h3>
         <p>В каждом зале стоит камера. Пока питомец у мастера, мы присылаем ссылку, и вы смотрите стрижку с телефона. Если дома заметите неровность, в течение трёх дней поправим бесплатно.</p>
       </div>
-      <div class="lcard reveal">
+      <div class="lcard reveal d1">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#4b7378" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
         <h3>наша команда</h3>
         <p>12 мастеров, у каждого свои любимые породы: от йорков и шпицев до хаски и мейн-кунов. При записи подберём того, кто лучше знает вашего питомца. Успокоительное не даём, работаем терпением.</p>
       </div>
-      <div class="lcard reveal">
+      <div class="lcard reveal d2">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#4b7378" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <h3>наш онлайн</h3>
         <p>Записаться можно на сайте за минуту: выберите услугу, день и время. С каждого визита возвращаем 5% баллами, ими можно оплатить до половины следующей стрижки.</p>
@@ -378,13 +440,13 @@ footer .title{color:var(--peach)}
     <p class="lede reveal">В команде 12 мастеров. Вот некоторые из них, остальных покажем при записи.</p>
     <div class="team">
       <div class="master reveal"><img src="images/hero-poodle.jpg" alt="Белый пудель после стрижки" loading="lazy" style="object-position:55% 40%"><div class="b"><h3>ольга</h3><div class="since">старший мастер, с 2016 года</div><p>Шпицы, пудели, бишоны. Учит новых мастеров.</p></div></div>
-      <div class="master reveal"><img src="images/golden.jpg" alt="Золотистый пёс" loading="lazy"><div class="b"><h3>наталья</h3><div class="since">тримминг, с 2019 года</div><p>Шнауцеры, терьеры, дудлы. Жёсткую шерсть щиплет руками.</p></div></div>
-      <div class="master reveal"><img src="images/cocker-dryer.jpg" alt="Спаниеля сушат феном" loading="lazy" style="object-position:50% 30%"><div class="b"><h3>дмитрий</h3><div class="since">крупные породы, с 2021 года</div><p>Хаски, лабрадоры, овчарки. Вычёсывает подшёрсток.</p></div></div>
-      <div class="master reveal"><img src="images/cat.jpg" alt="Мастер расчёсывает кошку" loading="lazy" style="object-position:40% 50%"><div class="b"><h3>анна</h3><div class="since">фелинолог, с 2018 года</div><p>Только кошки. Мейн-куны, персы, британцы.</p></div></div>
+      <div class="master reveal d1"><img src="images/golden.jpg" alt="Золотистый пёс" loading="lazy"><div class="b"><h3>наталья</h3><div class="since">тримминг, с 2019 года</div><p>Шнауцеры, терьеры, дудлы. Жёсткую шерсть щиплет руками.</p></div></div>
+      <div class="master reveal d2"><img src="images/cocker-dryer.jpg" alt="Спаниеля сушат феном" loading="lazy" style="object-position:50% 30%"><div class="b"><h3>дмитрий</h3><div class="since">крупные породы, с 2021 года</div><p>Хаски, лабрадоры, овчарки. Вычёсывает подшёрсток.</p></div></div>
+      <div class="master reveal d3"><img src="images/cat.jpg" alt="Мастер расчёсывает кошку" loading="lazy" style="object-position:40% 50%"><div class="b"><h3>анна</h3><div class="since">фелинолог, с 2018 года</div><p>Только кошки. Мейн-куны, персы, британцы.</p></div></div>
       <div class="master reveal"><img src="images/brushing.jpg" alt="Мастер расчёсывает шпица" loading="lazy"><div class="b"><h3>ксения</h3><div class="since">с 2020 года</div><p>Шпицы и померанцы. Стрижки «под мишку».</p></div></div>
-      <div class="master reveal"><img src="images/scissors.jpg" alt="Стрижка белой собачки" loading="lazy"><div class="b"><h3>марина</h3><div class="since">креативный груминг, с 2017 года</div><p>Йорки, мальтипу, ши-тцу. Выставочные стрижки.</p></div></div>
-      <div class="master reveal"><img src="images/white-face.jpg" alt="Белая пушистая собака" loading="lazy" style="object-position:50% 40%"><div class="b"><h3>егор</h3><div class="since">с 2022 года</div><p>Самоеды и пушистые породы. Терпеливо разбирает колтуны.</p></div></div>
-      <div class="master reveal"><img src="images/dryer.jpg" alt="Собаку сушат феном" loading="lazy"><div class="b"><h3>вера</h3><div class="since">мытьё и SPA, с 2021 года</div><p>Уходовая косметика, маски для шерсти, щенки до года.</p></div></div>
+      <div class="master reveal d1"><img src="images/scissors.jpg" alt="Стрижка белой собачки" loading="lazy"><div class="b"><h3>марина</h3><div class="since">креативный груминг, с 2017 года</div><p>Йорки, мальтипу, ши-тцу. Выставочные стрижки.</p></div></div>
+      <div class="master reveal d2"><img src="images/white-face.jpg" alt="Белая пушистая собака" loading="lazy" style="object-position:50% 40%"><div class="b"><h3>егор</h3><div class="since">с 2022 года</div><p>Самоеды и пушистые породы. Терпеливо разбирает колтуны.</p></div></div>
+      <div class="master reveal d3"><img src="images/dryer.jpg" alt="Собаку сушат феном" loading="lazy"><div class="b"><h3>вера</h3><div class="since">мытьё и SPA, с 2021 года</div><p>Уходовая косметика, маски для шерсти, щенки до года.</p></div></div>
     </div>
   </div>
 </section>
@@ -549,6 +611,84 @@ footer .title{color:var(--peach)}
   gal.addEventListener('scroll', upd, { passive: true });
   window.addEventListener('resize', upd);
   upd();
+})();
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Фото питомца"><button type="button" aria-label="Закрыть">×</button><img src="" alt=""></div>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* открыто сейчас: салон работает 10–21 по Москве */
+  var on = document.getElementById('openNow');
+  function openState() {
+    var h = new Date(Date.now() + (new Date().getTimezoneOffset() + 180) * 60000).getHours();
+    var open = h >= 10 && h < 21;
+    on.classList.toggle('closed', !open);
+    on.querySelector('em').textContent = open ? 'открыто до 21:00' : 'откроемся в 10:00';
+  }
+  openState(); setInterval(openState, 60000);
+
+  /* параллакс фото на первом экране */
+  var hImg = document.querySelector('.hero-card img'), ticking = false;
+  if (!reduce) window.addEventListener('scroll', function () {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = Math.min(scrollY, 900);
+      hImg.style.transform = 'translateY(' + (y * 0.18) + 'px) scale(' + (1 + y * 0.00012) + ')';
+      ticking = false;
+    });
+  }, { passive: true });
+
+  /* счётчики */
+  var cio = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return; cio.unobserve(e.target);
+      var el = e.target, to = +el.dataset.count, plus = el.dataset.plus || '', t0 = null;
+      function fmt(n) { return n.toLocaleString('ru-RU'); }
+      if (reduce) { el.textContent = fmt(to) + plus; return; }
+      function step(t) { if (!t0) t0 = t; var k = Math.min((t - t0) / 1600, 1); k = 1 - Math.pow(1 - k, 3);
+        el.textContent = fmt(Math.round(to * k)) + (k === 1 ? plus : ''); if (k < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+  }, { threshold: .6 });
+  document.querySelectorAll('[data-count]').forEach(function (el) { cio.observe(el); });
+
+  /* лента питомцев листается сама, пока на неё не навели */
+  var gal = document.getElementById('gal'), paused = false;
+  ['mouseenter', 'touchstart', 'focusin'].forEach(function (ev) { gal.addEventListener(ev, function () { paused = true; }, { passive: true }); });
+  gal.addEventListener('mouseleave', function () { paused = false; });
+  if (!reduce) setInterval(function () {
+    if (paused || document.hidden) return;
+    var f = gal.querySelector('figure'), st = f.offsetWidth + 18;
+    if (gal.scrollLeft + gal.clientWidth >= gal.scrollWidth - 5) gal.scrollTo({ left: 0, behavior: 'smooth' });
+    else gal.scrollBy({ left: st, behavior: 'smooth' });
+  }, 3200);
+
+  /* фото питомцев открываются крупно */
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  gal.querySelectorAll('figure').forEach(function (f) {
+    f.tabIndex = 0;
+    function open() { var i = f.querySelector('img'); lbImg.src = i.src; lbImg.alt = i.alt; lb.classList.add('on'); lb.querySelector('button').focus(); }
+    f.addEventListener('click', open);
+    f.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+  function close() { lb.classList.remove('on'); }
+  lb.addEventListener('click', function (e) { if (e.target !== lbImg) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+
+  /* следы лапок за мышкой */
+  if (!reduce && matchMedia('(pointer: fine)').matches) {
+    var last = 0, side = 1;
+    var svg = '<svg viewBox="0 0 40 40" fill="#4b7378"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></svg>';
+    document.addEventListener('mousemove', function (e) {
+      var now = Date.now(); if (now - last < 140) return; last = now; side = -side;
+      var p = document.createElement('div'); p.className = 'paw'; p.innerHTML = svg;
+      p.style.left = (e.clientX + side * 8 - 9) + 'px'; p.style.top = (e.clientY + 14) + 'px';
+      document.body.appendChild(p);
+      requestAnimationFrame(function () { p.style.opacity = 0; p.style.transform = 'scale(.6)'; });
+      setTimeout(function () { p.remove(); }, 1000);
+    });
+  }
 })();
 </script>
 </body>
