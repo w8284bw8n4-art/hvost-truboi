@@ -85,7 +85,12 @@ section{padding:60px 0}
 .collage .big{grid-column:1/-1;aspect-ratio:16/10;border-radius:28px;overflow:hidden}
 .collage .sm{aspect-ratio:4/3;border-radius:18px;overflow:hidden}
 .collage img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
-.collage div:hover img{transform:scale(1.05)}
+.collage .big img{transition:opacity .35s ease,transform .8s ease}
+.collage .big img.fade{opacity:0;transform:scale(1.03)}
+.collage .sm{padding:0;border:0;cursor:pointer;background:none;position:relative;outline-offset:3px}
+.collage .sm::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px transparent;transition:box-shadow .25s}
+.collage .sm:hover img{transform:scale(1.06)}
+.collage .sm:focus-visible{outline:3px solid var(--teal)}
 
 /* ---------- вам понравится ---------- */
 .like{background:var(--bg)}
@@ -291,9 +296,9 @@ footer .title{color:var(--peach)}
     </div>
     <div class="collage reveal">
       <div class="big"><img src="images/play.jpg" alt="Две собаки играют с мячом" loading="lazy"></div>
-      <div class="sm"><img src="images/brushing.jpg" alt="Мастер расчёсывает шпица" loading="lazy"></div>
-      <div class="sm"><img src="images/cat.jpg" alt="Мастер расчёсывает кошку" loading="lazy"></div>
-      <div class="sm"><img src="images/sleep.jpg" alt="Щенок спит на лежанке" loading="lazy"></div>
+      <button type="button" class="sm" aria-label="Показать крупно: мастер расчёсывает шпица"><img src="images/brushing.jpg" alt="Мастер расчёсывает шпица" loading="lazy"></button>
+      <button type="button" class="sm" aria-label="Показать крупно: мастер расчёсывает кошку"><img src="images/cat.jpg" alt="Мастер расчёсывает кошку" loading="lazy"></button>
+      <button type="button" class="sm" aria-label="Показать крупно: щенок спит на лежанке"><img src="images/sleep.jpg" alt="Щенок спит на лежанке" loading="lazy"></button>
     </div>
   </div>
 </section>
@@ -489,6 +494,24 @@ footer .title{color:var(--peach)}
   /* мягкий зум фото на первом экране */
   var hc = document.getElementById('heroCard');
   requestAnimationFrame(function () { hc.classList.add('on'); });
+
+  /* «о нас»: клик по маленькому фото делает его главным */
+  var big = document.querySelector('.collage .big img'), busy = false;
+  document.querySelectorAll('.collage .sm').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (busy) return; busy = true;
+      var small = btn.querySelector('img');
+      var bSrc = big.getAttribute('src'), bAlt = big.alt;
+      big.classList.add('fade');
+      setTimeout(function () {
+        big.src = small.getAttribute('src'); big.alt = small.alt;
+        small.src = bSrc; small.alt = bAlt;
+        btn.setAttribute('aria-label', 'Показать крупно: ' + bAlt.charAt(0).toLowerCase() + bAlt.slice(1));
+        big.classList.remove('fade');
+        setTimeout(function () { busy = false; }, 350);
+      }, 350);
+    });
+  });
 
   /* мобильное меню */
   var burger = document.querySelector('.burger'), mnav = document.querySelector('.mnav');
