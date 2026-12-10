@@ -4,736 +4,422 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Хвост трубой: груминг на Покровке</title>
-<meta name="description" content="Груминг-салон для собак и кошек в центре Москвы, ул. Покровка, 17. Один питомец за раз, зоотакси туда и обратно. Первый визит −15%. Запись: +7 925 457-51-19.">
+<meta name="description" content="Груминг-салон для собак и кошек в центре Москвы, ул. Покровка, 17. Онлайн-камера, 3 дня на бесплатные правки, зоотакси, гостиница и детский сад. Запись: +7 925 457-51-19.">
 <meta property="og:title" content="Хвост трубой: груминг на Покровке">
-<meta property="og:description" content="Один питомец за раз. Заберём и привезём обратно. Первый визит −15%.">
+<meta property="og:description" content="Груминг для собак и кошек. Первый визит −15%.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="images/hero-poodle.jpg">
-<meta name="theme-color" content="#000000">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231d1d1f'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='20' cy='25' rx='7' ry='6'/%3E%3Ccircle cx='12' cy='17' r='3'/%3E%3Ccircle cx='17' cy='12' r='3'/%3E%3Ccircle cx='23' cy='12' r='3'/%3E%3Ccircle cx='28' cy='17' r='3'/%3E%3C/g%3E%3C/svg%3E">
+<meta property="og:image" content="images/pom-towel.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%233d6461'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='20' cy='25' rx='7' ry='6'/%3E%3Ccircle cx='12' cy='17' r='3'/%3E%3Ccircle cx='17' cy='12' r='3'/%3E%3Ccircle cx='23' cy='12' r='3'/%3E%3Ccircle cx='28' cy='17' r='3'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/hero-poodle.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <!-- Сюда вставьте код счётчика Яндекс Метрики или пикселя VK -->
 <style>
 *{box-sizing:border-box}
-:root{
-  --ink:#1d1d1f; --ink2:#6e6e73; --ink3:#86868b; --bg:#fbfbfd; --gray:#f5f5f7; --line:#d2d2d7;
-  --blue:#0071e3; --blue-hover:#0077ed; --link-dark:#2997ff; --gold:#f5c26b;
-  --ease:cubic-bezier(.25,.1,.25,1); --ease-out:cubic-bezier(.16,1,.3,1);
-}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:17px;line-height:1.47;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:root{--teal:#3d6461;--teal-dk:#2e4d4b;--teal-lt:#e8efee;--soft:#f4f7f6;--ink:#1f2b2a;--muted:#5f6f6d;--line:#dde6e4;--warm:#f2c38b}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.6}
 img{max-width:100%;height:auto;display:block}
-figure{margin:0}
-a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
+a{color:var(--teal)}
 a[href^="tel:"]{white-space:nowrap}
-h1,h2,h3,p{margin:0}
-.wrap{max-width:1024px;margin:0 auto;padding:0 22px}
-.wide{max-width:1260px;margin:0 auto;padding:0 22px}
-
-/* ---------- навигация ---------- */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:48px;background:rgba(22,22,23,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);transition:background .4s var(--ease)}
-.nav.light{background:rgba(251,251,253,.78);border-bottom:1px solid rgba(0,0,0,.06)}
-.nav .wide{height:100%;display:flex;align-items:center;gap:30px}
-.brand{display:flex;align-items:center;gap:8px;color:#f5f5f7;font-weight:600;font-size:15px;margin-right:auto;text-decoration:none!important;transition:color .4s}
-.nav.light .brand{color:var(--ink)}
-.nav nav{display:flex;gap:28px}
-.nav nav a{color:rgba(245,245,247,.82);font-size:13px;text-decoration:none;transition:color .3s}
-.nav nav a:hover{color:#fff}
-.nav.light nav a{color:rgba(29,29,31,.8)}
-.nav.light nav a:hover{color:var(--ink)}
-.pill{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff!important;border-radius:980px;padding:6px 14px;font-size:13px;font-weight:500;text-decoration:none!important;border:0;cursor:pointer;font-family:inherit;transition:background .2s,transform .2s}
-.pill:hover{background:var(--blue-hover)}
-.pill:active{transform:scale(.97)}
-.pill.big{padding:13px 26px;font-size:17px;font-weight:500}
-.more{font-size:19px;display:inline-flex;align-items:center;gap:4px}
-.more::after{content:"";width:7px;height:7px;border-top:1.6px solid currentColor;border-right:1.6px solid currentColor;transform:rotate(45deg);margin-left:3px}
-
-/* ---------- первый экран ---------- */
-.hero{position:relative;height:190vh;background:#000;color:#f5f5f7}
-.hero-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center}
-.hero-photo{position:absolute;left:0;right:0;bottom:0;top:min(40vh,380px);transform-origin:50% 40%;will-change:transform,border-radius}
-.hero-photo img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:0;transform:scale(1.12);transition:opacity 1.6s var(--ease),transform 2.4s var(--ease-out)}
-.loaded .hero-photo img{opacity:1;transform:scale(1)}
-.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 62%,rgba(0,0,0,.75) 100%)}
-.hero-copy{position:relative;z-index:2;text-align:center;padding:104px 22px 0;will-change:transform,opacity}
-.eyebrow{font-size:21px;font-weight:600;color:var(--gold);letter-spacing:.004em;margin-bottom:8px}
-.hero h1{font-size:clamp(44px,8.4vw,96px);line-height:1.03;font-weight:700;letter-spacing:-.035em}
-.hero .sub{font-size:clamp(19px,2.2vw,26px);color:#d2d2d7;margin-top:14px;font-weight:500;letter-spacing:-.01em}
-.hero .ctas{display:flex;gap:28px;justify-content:center;align-items:center;margin-top:26px;flex-wrap:wrap}
-.hero .more{color:var(--link-dark)}
-.fade-seq>*{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1.2s var(--ease-out)}
-.loaded .fade-seq>*{opacity:1;transform:none}
-.loaded .fade-seq>*:nth-child(2){transition-delay:.15s}
-.loaded .fade-seq>*:nth-child(3){transition-delay:.3s}
-.loaded .fade-seq>*:nth-child(4){transition-delay:.45s}
-.hero-bottom{position:absolute;z-index:2;bottom:34px;left:0;right:0;display:flex;justify-content:space-between;max-width:1260px;margin:0 auto;gap:40px;font-size:14px;color:#d2d2d7;flex-wrap:wrap;padding:0 40px}
-.hero-bottom div:nth-child(2){display:none}
-.hero-bottom b{display:block;color:#fff;font-size:28px;font-weight:700;letter-spacing:-.02em}
-.hero-bottom div{text-align:center}
-
-/* ---------- манифест со словами ---------- */
-.manifest{background:#000;color:#f5f5f7;padding:18vh 0 22vh}
-.manifest p{font-size:clamp(30px,4.6vw,56px);line-height:1.12;font-weight:700;letter-spacing:-.03em;max-width:980px}
-.manifest .w{color:#3a3a3c;transition:color .35s var(--ease)}
-.manifest .w.on{color:#f5f5f7}
-.manifest .w.hi.on{color:var(--gold)}
-
-/* ---------- общие секции ---------- */
-section{position:relative}
-.sec{padding:130px 0}
-.sec.gray{background:var(--gray)}
-.sec.dark{background:#000;color:#f5f5f7}
-.headline{font-size:clamp(40px,6vw,72px);line-height:1.05;font-weight:700;letter-spacing:-.035em}
-.headline .muted{color:var(--ink3)}
-.dark .headline .muted{color:#86868b}
-.lede{font-size:clamp(19px,2vw,24px);line-height:1.38;color:var(--ink2);max-width:720px;margin-top:20px;font-weight:500;letter-spacing:-.012em}
-.dark .lede{color:#a1a1a6}
-.center{text-align:center}
-.center .lede{margin-left:auto;margin-right:auto}
-
-.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.2s var(--ease-out)}
+h1,h2,h3{font-family:Comfortaa,Nunito,sans-serif;font-weight:700;margin:0;line-height:1.15;text-transform:lowercase}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:70px 0}
+.title{font-size:clamp(34px,4.4vw,52px);color:var(--teal);margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;text-decoration:none;font-family:Comfortaa,sans-serif;font-weight:700;font-size:15px;text-transform:lowercase;padding:14px 26px;border-radius:99px;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--teal-dk)}
+.btn:active{transform:scale(.97)}
+.btn.light{background:#fff;color:var(--teal)}
+.btn.light:hover{background:var(--teal-lt)}
+.btn.glass{background:rgba(255,255,255,.22);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.arrow{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.arrow svg{width:14px;height:14px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
-.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
 
-/* ---------- процесс: липкое фото ---------- */
-.process{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;margin-top:80px}
-.p-media{position:sticky;top:96px;height:calc(100vh - 140px);max-height:700px;border-radius:30px;overflow:hidden;background:#000}
-.p-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s var(--ease),transform 1.6s var(--ease-out)}
-.p-media img.on{opacity:1;transform:scale(1)}
-.p-media .tag{position:absolute;left:20px;bottom:20px;z-index:2;background:rgba(0,0,0,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font-size:13px;font-weight:500;padding:7px 13px;border-radius:980px}
-.steps{padding:6vh 0 20vh}
-.step{min-height:68vh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .6s var(--ease)}
-.step.on{opacity:1}
-.step .n{font-size:15px;font-weight:600;color:var(--blue);margin-bottom:10px}
-.step h3{font-size:clamp(32px,3.6vw,44px);line-height:1.08;font-weight:700;letter-spacing:-.03em}
-.step p{font-size:19px;color:var(--ink2);margin-top:14px;line-height:1.45}
-.step img{display:none}
+/* шапка */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:70px}
+.logo{font-family:Comfortaa,sans-serif;font-weight:700;font-size:21px;color:var(--teal);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.top nav{display:flex;gap:24px}
+.top nav a{font-family:Comfortaa,sans-serif;font-size:14px;color:var(--muted);text-decoration:none;text-transform:lowercase}
+.top nav a:hover{color:var(--teal)}
 
-/* ---------- плитки ---------- */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(220px,auto);gap:20px;margin-top:70px}
-.tile{position:relative;border-radius:30px;overflow:hidden;background:#fff;padding:34px;display:flex;flex-direction:column;transition:transform .5s var(--ease-out),box-shadow .5s var(--ease)}
-.tile:hover{transform:scale(1.012);box-shadow:0 18px 50px rgba(0,0,0,.08)}
-.t-cat{grid-column:span 3;grid-row:span 2;background:#000;color:#f5f5f7;padding:0;justify-content:flex-end}
-.t-cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.t-cat .txt{position:relative;padding:34px;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0))}
-.t-gold{grid-column:span 3;grid-row:span 2;background:#000;color:#f5f5f7;padding:0;justify-content:flex-start}
-.t-gold img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
-.t-gold{justify-content:flex-end!important}
-.t-gold .txt{position:relative;padding:90px 34px 34px;background:linear-gradient(0deg,rgba(0,0,0,.9),rgba(0,0,0,.55) 60%,rgba(0,0,0,0))}
-.t-num{grid-column:span 2;justify-content:space-between}
-.tile h3{font-size:28px;line-height:1.12;font-weight:700;letter-spacing:-.025em}
-.tile p{color:var(--ink2);font-size:17px;margin-top:8px}
-.t-cat p,.t-gold p{color:#c7c7cc}
-.big-num{font-size:clamp(56px,6.4vw,80px);font-weight:800;letter-spacing:-.05em;line-height:1;background:linear-gradient(90deg,#0071e3,#a855f7 60%,#f97316);-webkit-background-clip:text;background-clip:text;color:transparent}
-.big-num small{font-size:.42em;letter-spacing:-.02em}
+/* первый экран */
+.hero{padding-top:10px}
+.hero-card{position:relative;border-radius:36px;overflow:hidden;height:min(78vh,680px);min-height:480px}
+.hero-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,35,34,.6) 0%,rgba(20,35,34,0) 55%)}
+.hero-text{position:absolute;z-index:2;left:48px;right:48px;bottom:44px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.hero h1{color:#fff;font-size:clamp(40px,6vw,76px);line-height:1.02;max-width:760px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
 
-/* ---------- цены ---------- */
-.seg{display:inline-flex;background:#e8e8ed;border-radius:980px;padding:4px;margin-top:40px;position:relative}
-.seg button{position:relative;z-index:1;border:0;background:none;font:inherit;font-size:15px;font-weight:500;color:var(--ink);padding:10px 22px;border-radius:980px;cursor:pointer;min-height:44px;transition:color .3s}
-.seg .thumb{position:absolute;top:4px;bottom:4px;left:4px;border-radius:980px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.12);transition:transform .45s var(--ease-out),width .45s var(--ease-out)}
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
-.pcard{background:#fff;border-radius:28px;padding:34px 30px;display:flex;flex-direction:column}
-.pcard .kind{font-size:13px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em}
-.pcard h3{font-size:28px;font-weight:700;letter-spacing:-.025em;margin-top:8px}
-.pcard .what{color:var(--ink2);margin-top:8px;font-size:16px;flex-grow:1}
-.pcard .amount{font-size:40px;font-weight:700;letter-spacing:-.035em;margin-top:26px;transition:opacity .25s}
-.pcard .amount.swap{opacity:0}
-.pcard .amount small{font-size:17px;font-weight:500;color:var(--ink3);letter-spacing:0}
-.extras{text-align:left;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:24px;overflow:hidden;margin-top:20px}
-.extras div{background:#fff;padding:22px 24px;font-size:15px;color:var(--ink2)}
-.extras b{display:block;color:var(--ink);font-size:21px;letter-spacing:-.02em;margin-bottom:2px}
-.fine{font-size:13px;color:var(--ink3);margin-top:18px}
+/* плашка с акцией */
+.promo{display:grid;grid-template-columns:1fr 1fr;border-radius:32px;overflow:hidden;background:linear-gradient(135deg,#4d7774,#3d6461);color:#fff;min-height:300px}
+.promo .txt{padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.chip{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:rgba(255,255,255,.18);border-radius:99px;padding:6px 14px;font-size:13px}
+.promo h2{font-size:clamp(30px,3.4vw,42px);color:#fff}
+.promo p{opacity:.85;margin-top:10px}
+.promo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 
-/* ---------- зоотакси ---------- */
-.taxi{background:#000;color:#f5f5f7;overflow:hidden}
-.taxi-media{position:relative;height:96vh;overflow:hidden;margin:0 auto;max-width:1500px}
-.taxi-media img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;object-position:50% 30%;will-change:transform}
-.taxi-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,#000 100%)}
-.taxi-head{position:relative;z-index:2;text-align:center;padding:130px 22px 50px}
-.taxi-body{padding:0 0 130px;margin-top:-18vh;position:relative;z-index:2}
-.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
-.zone{background:#1d1d1f;border-radius:26px;padding:30px}
-.zone b{display:block;font-size:44px;font-weight:700;letter-spacing:-.04em}
-.zone span{color:#a1a1a6}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
-.how div{border-top:1px solid #424245;padding-top:18px;color:#a1a1a6;font-size:16px}
-.how b{display:block;color:#f5f5f7;font-size:19px;margin-bottom:6px}
+/* о нас */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about p{font-size:19px;color:var(--muted);margin-bottom:16px}
+.about p b{color:var(--ink)}
+.about-photo{border-radius:32px;overflow:hidden;aspect-ratio:5/4}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.facts{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.facts b{display:block;font-family:Comfortaa,sans-serif;font-size:34px;color:var(--teal)}
+.facts span{font-size:14px;color:var(--muted)}
 
-/* ---------- мастера: горизонтальная лента ---------- */
-.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:60px max(22px,calc((100vw - 1216px)/2)) 30px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.card{flex:none;width:min(400px,82vw);height:560px;border-radius:30px;overflow:hidden;position:relative;scroll-snap-align:center;background:#000;color:#fff}
-.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease-out)}
-.card:hover img{transform:scale(1.04)}
-.card .txt{position:absolute;left:0;right:0;bottom:0;padding:90px 30px 30px;background:linear-gradient(0deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.6) 55%,rgba(0,0,0,0) 100%)}
-.card .role{font-size:13px;font-weight:600;color:var(--gold);text-transform:uppercase;letter-spacing:.06em}
-.card h3{font-size:30px;font-weight:700;letter-spacing:-.03em;margin-top:6px}
-.card p{font-size:16px;color:#e5e5ea;margin-top:8px;max-width:300px}
-.rail-ctl{display:flex;justify-content:flex-end;gap:14px}
-.rail-ctl button{width:44px;height:44px;border-radius:50%;border:0;background:#e8e8ed;cursor:pointer;display:grid;place-items:center;transition:background .2s}
-.rail-ctl button:hover{background:#dcdce1}
-.rail-ctl svg{width:16px;height:16px}
+/* почему к нам */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{background:#fff;border-radius:28px;padding:32px;box-shadow:0 6px 30px rgba(31,43,42,.07)}
+.icon{width:52px;height:52px;border-radius:16px;background:var(--teal-lt);display:grid;place-items:center;margin-bottom:22px}
+.icon svg{width:24px;height:24px}
+.why-card h3{font-size:22px;color:var(--teal);margin-bottom:12px}
+.why-card p{color:var(--muted);font-size:16px}
+.soft{background:var(--soft)}
 
-/* ---------- отзывы ---------- */
-.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:70px}
-.quote{background:#fff;border-radius:28px;padding:38px}
-.quote p{font-size:22px;line-height:1.36;font-weight:600;letter-spacing:-.02em}
-.quote .who{margin-top:22px;font-size:15px;color:var(--ink3)}
-.stars{color:#f5a623;letter-spacing:2px;font-size:15px;margin-bottom:14px}
+/* собаки и кошки */
+.pets{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pet{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/3.2;display:block;color:#fff;text-decoration:none}
+.pet img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.pet:hover img{transform:scale(1.04)}
+.pet::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,35,34,.65),rgba(20,35,34,0) 50%)}
+.pet .bar{position:absolute;z-index:2;left:30px;right:30px;bottom:28px;display:flex;justify-content:space-between;align-items:center}
+.pet h3{font-size:clamp(26px,2.8vw,34px);color:#fff}
 
-/* ---------- вопросы ---------- */
-.faq{max-width:820px;margin:60px auto 0}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:26px 0;font-size:21px;font-weight:600;letter-spacing:-.02em;display:flex;justify-content:space-between;gap:20px}
+/* цены */
+.sizes{display:inline-flex;background:var(--teal-lt);border-radius:99px;padding:5px;margin-bottom:24px;flex-wrap:wrap}
+.sizes button{border:0;background:none;font-family:Comfortaa,sans-serif;font-weight:700;font-size:14px;color:var(--teal);padding:10px 20px;border-radius:99px;cursor:pointer;min-height:44px}
+.sizes button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.price-cols{display:grid;grid-template-columns:1.3fr 1fr;gap:22px}
+.plist{background:#fff;border-radius:28px;padding:14px 32px;box-shadow:0 6px 30px rgba(31,43,42,.07)}
+.plist h3{font-size:20px;color:var(--teal);padding:18px 0 4px}
+.row{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row small{display:block;color:var(--muted);font-size:14px}
+.row .p{font-family:Comfortaa,sans-serif;font-weight:700;white-space:nowrap;color:var(--teal)}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+
+/* доп. услуги: полосы */
+.bars{display:grid;gap:14px}
+.sbar{display:flex;align-items:center;gap:22px;background:var(--teal);color:#fff;border-radius:28px;padding:18px 18px 18px 22px;text-decoration:none;transition:background .2s}
+.sbar:hover{background:var(--teal-dk)}
+.sbar .ph{width:84px;height:84px;border-radius:20px;overflow:hidden;flex:none}
+.sbar .ph img{width:100%;height:100%;object-fit:cover}
+.sbar h3{font-size:22px;color:#fff}
+.sbar p{opacity:.82;font-size:15px;margin-top:4px}
+.sbar .grow{flex:1}
+.sbar .cost{font-family:Comfortaa,sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
+
+/* мастера */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.master{border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 6px 30px rgba(31,43,42,.07)}
+.master img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.master .b{padding:24px 26px 28px}
+.master h3{font-size:22px;color:var(--teal)}
+.master .since{font-size:14px;color:var(--muted);margin:4px 0 10px}
+.master p{font-size:16px;color:var(--muted)}
+
+/* отзывы */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{background:var(--soft);border-radius:28px;padding:30px}
+.review .stars{color:var(--warm);letter-spacing:2px;margin-bottom:10px}
+.review p{font-size:16px}
+.review .who{font-family:Comfortaa,sans-serif;font-weight:700;color:var(--teal);margin-top:16px;font-size:15px}
+
+/* вопросы */
+.faq{max-width:860px}
+.faq details{background:#fff;border-radius:22px;margin-bottom:12px;padding:0 26px;box-shadow:0 4px 20px rgba(31,43,42,.05)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-weight:400;font-size:28px;line-height:.8;color:var(--ink3);transition:transform .35s var(--ease-out)}
+.faq summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1;transition:transform .25s}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 0 26px;color:var(--ink2);font-size:17px;max-width:680px}
+.faq details p{padding-bottom:20px;color:var(--muted)}
 
-/* ---------- запись ---------- */
-.book{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:70px;text-align:left}
-.book-photo{border-radius:30px;overflow:hidden;position:relative;min-height:520px;background:#000}
-.book-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.book-photo .badge{position:absolute;left:24px;top:24px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:18px;padding:16px 20px;color:var(--ink)}
-.book-photo .badge b{display:block;font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1}
-.book-photo .badge span{font-size:14px;color:var(--ink2)}
-form{background:#fff;border-radius:30px;padding:40px;display:grid;gap:14px;align-content:start}
-form h3{font-size:28px;font-weight:700;letter-spacing:-.025em;margin-bottom:6px}
-.field{position:relative}
-.field input,.field select{width:100%;font:inherit;font-size:17px;padding:24px 16px 8px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;transition:border-color .2s,box-shadow .2s}
-.field label{position:absolute;left:17px;top:16px;font-size:17px;color:var(--ink3);pointer-events:none;transition:all .2s var(--ease)}
-.field input:focus,.field select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(0,113,227,.15)}
-.field input:focus+label,.field input:not(:placeholder-shown)+label,.field select+label{top:7px;font-size:12px}
-.check{display:flex;gap:12px;align-items:center;font-size:15px;color:var(--ink);cursor:pointer;padding:6px 2px}
-.check input{width:22px;height:22px;accent-color:var(--blue);flex:none}
-form .pill.big{width:100%;margin-top:6px}
-.small{font-size:12px;color:var(--ink3)}
+/* запись и контакты */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+form{background:var(--soft);border-radius:32px;padding:38px;display:grid;gap:12px;align-content:start}
+form h3{font-size:28px;color:var(--teal);margin-bottom:8px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
+input,select{font:inherit;font-size:16px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(61,100,97,.15)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.check{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--ink);font-weight:600;padding:6px 0}
+.check input{width:20px;height:20px;accent-color:var(--teal)}
+form .btn{justify-content:center;margin-top:6px}
+.small{font-size:12px;color:var(--muted)}
+.contacts{border-radius:32px;background:var(--teal);color:#fff;padding:38px;display:flex;flex-direction:column;gap:22px}
+.contacts h3{font-size:28px;color:#fff}
+.contacts .item b{display:block;font-family:Comfortaa,sans-serif;font-size:14px;opacity:.7;margin-bottom:2px;text-transform:lowercase}
+.contacts .item{font-size:18px}
+.contacts a{color:#fff}
+.contacts .bonus{margin-top:auto;background:rgba(255,255,255,.14);border-radius:22px;padding:20px 22px;font-size:15px}
+.contacts .bonus b{display:block;font-family:Comfortaa,sans-serif;font-size:20px;margin-bottom:4px}
 
-/* ---------- подвал ---------- */
-footer{background:var(--gray);font-size:12px;color:var(--ink2);padding:40px 0 30px}
-.f-top{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
-.f-top b{display:block;color:var(--ink);font-size:13px;font-weight:600;margin-bottom:8px}
-.f-top div{line-height:1.8}
-.f-top a{color:var(--ink2)}
-.credits{padding-top:18px;line-height:1.7}
-.credits a{color:var(--ink2);text-decoration:underline}
+footer{padding:34px 0 40px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+.credits{max-width:760px;line-height:1.7}
 
-
-/* ---------- для хозяев: камера и правки ---------- */
-.care{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;margin-top:70px}
-.cam{position:relative;border-radius:30px;overflow:hidden;min-height:560px;background:#111}
-.cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
-.cam::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.2) 45%,rgba(0,0,0,.35) 100%)}
-.cam .live{position:absolute;z-index:2;left:22px;top:22px;display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;padding:7px 12px;border-radius:980px}
-.cam .dot{width:8px;height:8px;border-radius:50%;background:#ff3b30;animation:pulse 1.6s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,59,48,.7)}70%{box-shadow:0 0 0 10px rgba(255,59,48,0)}100%{box-shadow:0 0 0 0 rgba(255,59,48,0)}}
-.cam .timer{position:absolute;z-index:2;right:22px;top:22px;color:#fff;font-size:13px;font-variant-numeric:tabular-nums;background:rgba(0,0,0,.55);padding:7px 12px;border-radius:980px}
-.cam .txt{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:36px}
-.cam h3,.fix h3,.stay-card h3{font-size:clamp(28px,3vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
-.cam p{color:#c7c7cc;margin-top:10px;max-width:460px}
-.fix{border-radius:30px;background:#1d1d1f;padding:40px;display:flex;flex-direction:column;justify-content:space-between}
-.fix .days{font-size:clamp(110px,12vw,170px);font-weight:800;letter-spacing:-.06em;line-height:.9;background:linear-gradient(160deg,#f5c26b,#ff7a59 55%,#ff3b8d);-webkit-background-clip:text;background-clip:text;color:transparent}
-.fix .days small{font-size:.34em;letter-spacing:-.03em}
-.fix p{color:#a1a1a6;margin-top:12px}
-
-/* ---------- гостиница и детский сад ---------- */
-.stay{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:70px}
-.stay-card{border-radius:30px;overflow:hidden;background:var(--gray);display:flex;flex-direction:column}
-.stay-card .ph{aspect-ratio:16/11;overflow:hidden}
-.stay-card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease-out)}
-.stay-card:hover .ph img{transform:scale(1.05)}
-.stay-card .body{padding:34px 36px 38px;display:flex;flex-direction:column;flex-grow:1}
-.stay-card .kind{font-size:13px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
-.stay-card ul{list-style:none;padding:0;margin:18px 0 0;color:var(--ink2);flex-grow:1}
-.stay-card li{padding:9px 0 9px 28px;border-top:1px solid var(--line);position:relative}
-.stay-card li::before{content:"";position:absolute;left:2px;top:16px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
-.stay-card .cost{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:22px;flex-wrap:wrap}
-.stay-card .cost b{font-size:34px;font-weight:700;letter-spacing:-.035em}
-.stay-card .cost b small{font-size:16px;font-weight:500;color:var(--ink3);letter-spacing:0}
-
-/* ---------- бонусы и онлайн-запись ---------- */
-.bonus{display:flex;align-items:center;gap:22px;background:linear-gradient(120deg,#eef4ff,#f6efff 60%,#fff3ea);border-radius:26px;padding:26px 32px;margin-top:20px;text-align:left}
-.bonus .coin{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:800;color:#fff;background:linear-gradient(140deg,#0071e3,#a855f7);box-shadow:0 8px 20px rgba(113,80,230,.3)}
-.bonus b{display:block;font-size:21px;letter-spacing:-.02em}
-.bonus span{color:var(--ink2);font-size:16px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.field input[type=date]{min-height:58px}
-.field .up{top:7px;font-size:12px}
-
-/* ---------- адаптив ---------- */
-@media (max-width:1068px){
-  .nav nav{display:none}
-}
+@media (max-width:1000px){.top nav{display:none}}
 @media (max-width:860px){
-  .sec{padding:90px 0}
-  .process{grid-template-columns:1fr;margin-top:40px}
-  .p-media{display:none}
-  .steps{padding:0}
-  .step{min-height:0;opacity:1;margin-bottom:60px}
-  .step img{display:block;border-radius:24px;margin-top:22px;aspect-ratio:4/3;object-fit:cover;width:100%}
-  .bento{grid-template-columns:1fr 1fr}
-  .t-cat,.t-gold{grid-column:span 2;grid-row:auto;min-height:440px}
-  .t-num{grid-column:span 1}
-  .price-grid,.zones,.how,.quotes,.book,.care,.stay{grid-template-columns:1fr}
-  .cam{min-height:460px}
-  .bonus{flex-direction:column;align-items:flex-start;gap:14px;padding:24px}
-  .extras{grid-template-columns:1fr 1fr}
-  .f-top{grid-template-columns:1fr 1fr}
-  .book-photo{min-height:380px}
-  .taxi-media{height:70vh}
-  .taxi-head{padding:90px 22px 36px}
-  .taxi-body{margin-top:-8vh}
+  section{padding:50px 0}
+  .promo,.about,.why,.pets,.price-cols,.team,.reviews,.book{grid-template-columns:1fr}
+  .promo img{height:260px}
+  .about{gap:30px}
+  .hero-text{left:24px;right:24px;bottom:28px}
+  .sbar{flex-wrap:wrap}
+  .sbar .cost{width:100%;padding-left:106px}
 }
 @media (max-width:560px){
-  .hero{height:160vh}
-  .hero-photo{top:44vh}
-  .hero-photo img{object-fit:cover;object-position:56% 35%}
-  .hero-bottom{gap:22px;bottom:26px;padding:0 22px}
-  .hero-bottom b{font-size:22px}
-  .t-num{grid-column:span 2}
-  .tile{padding:28px}
-  .t-cat,.t-gold{padding:0}
-  .row2{grid-template-columns:1fr}
-  .t-cat .txt,.t-gold .txt{padding-left:26px;padding-right:26px}
-  .seg button{padding:10px 14px;font-size:14px}
-  form{padding:28px 22px}
-  .card{height:500px}
+  .wrap{padding:0 16px}
+  .hero-card{border-radius:28px;height:72vh}
+  .promo .txt,form,.contacts{padding:28px 22px}
+  .two{grid-template-columns:1fr}
+  .plist{padding:6px 20px}
+  .sbar .ph{width:64px;height:64px}
+  .sbar .cost{padding-left:86px}
+  .top .wrap{gap:12px}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{transition:none!important;animation:none!important}
-  .reveal,.fade-seq>*,.hero-photo img{opacity:1!important;transform:none!important}
-  .manifest .w{color:#f5f5f7}
-}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <div class="wide">
-    <a href="#top" class="brand">
-      <svg width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></g></svg>
-      Хвост трубой
-    </a>
+<header class="top">
+  <div class="wrap">
+    <a href="#" class="logo"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#3d6461"/><g fill="#fff"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></g></svg>хвост трубой</a>
     <nav>
-      <a href="#process">Как мы работаем</a>
-      <a href="#prices">Цены</a>
-      <a href="#taxi">Зоотакси</a>
-      <a href="#stay">Гостиница</a>
-      <a href="#team">Мастера</a>
-      <a href="#faq">Вопросы</a>
+      <a href="#about">о нас</a>
+      <a href="#prices">цены</a>
+      <a href="#extra">гостиница</a>
+      <a href="#extra">детский сад</a>
+      <a href="#team">мастера</a>
+      <a href="#contacts">контакты</a>
     </nav>
-    <a href="#book" class="pill">Записаться</a>
+    <a href="#book" class="btn">записаться</a>
   </div>
 </header>
 
-<main id="top">
-<section class="hero" id="hero">
-  <div class="hero-stage">
-    <figure class="hero-photo" id="heroPhoto"><img src="images/hero-poodle.jpg" width="2000" height="1334" alt="Белый пудель после стрижки на чёрном фоне" fetchpriority="high"></figure>
-    <div class="hero-copy fade-seq" id="heroCopy">
-      <div class="eyebrow">Хвост трубой</div>
-      <h1>Груминг.<br>Без суеты.</h1>
-      <p class="sub">Собаки и кошки. Покровка, 17. Первый визит −15%.</p>
-      <div class="ctas"><a href="#book" class="pill big">Записаться</a><a href="#prices" class="more">Смотреть цены</a></div>
-    </div>
-    <div class="hero-bottom fade-seq">
-      <div><b>1</b>питомец за раз</div>
-      <div><b>−15%</b>на первый визит</div>
-      <div><b>10–21</b>каждый день</div>
-    </div>
-  </div>
-</section>
-
-<section class="manifest">
+<main>
+<section class="hero">
   <div class="wrap">
-    <p id="manifest">Никаких клеток и очередей. Пока мастер работает с вашим питомцем, в салоне больше никого нет. Поэтому даже те, кто боится фена, уходят спокойными. И красивыми.</p>
-  </div>
-</section>
-
-<section class="sec" id="process">
-  <div class="wrap center">
-    <h2 class="headline reveal">Как проходит визит.<br><span class="muted">Шаг за шагом.</span></h2>
-  </div>
-  <div class="wide">
-    <div class="process">
-      <div class="p-media" id="pMedia">
-        <img src="images/dryer.jpg" alt="Собаку сушат феном и расчёсывают" class="on" loading="lazy">
-        <img src="images/scissors.jpg" alt="Мастер подстригает белую собачку ножницами" loading="lazy">
-        <img src="images/shake.jpg" alt="Ретривер стряхивает воду" loading="lazy">
-        <img src="images/pom-towel.jpg" alt="Шпиц в полотенце" loading="lazy">
-        <span class="tag" id="pTag">Шаг 1 из 4</span>
-      </div>
-      <div class="steps">
-        <div class="step on" data-i="0"><div class="n">01</div><h3>Знакомство</h3><p>Мастер смотрит шерсть и кожу, спрашивает о характере и привычках. Называет цену до начала работы, никаких сюрпризов на кассе.</p><img src="images/dryer.jpg" alt="" loading="lazy"></div>
-        <div class="step" data-i="1"><div class="n">02</div><h3>Стрижка ножницами</h3><p>Машинка только там, где без неё нельзя. Остальное руками: так шерсть ложится мягче и дольше держит форму.</p><img src="images/scissors.jpg" alt="" loading="lazy"></div>
-        <div class="step" data-i="2"><div class="n">03</div><h3>Мытьё и сушка</h3><p>Профессиональная косметика под тип шерсти. Тихий фен и перерывы, если питомец устал.</p><img src="images/shake.jpg" alt="" loading="lazy"></div>
-        <div class="step" data-i="3"><div class="n">04</div><h3>Фото и домой</h3><p>Присылаем фото «до» и «после» и пишем, когда забирать. Или сами привозим домой.</p><img src="images/pom-towel.jpg" alt="" loading="lazy"></div>
+    <div class="hero-card">
+      <img src="images/pom-towel.jpg" width="1000" height="667" alt="Шпиц в розовом полотенце после мытья" fetchpriority="high">
+      <div class="hero-text">
+        <h1>груминг<br>без суеты</h1>
+        <div class="actions"><a href="#prices" class="btn glass">цены</a><a href="#book" class="btn light">записаться</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec dark" id="care">
-  <div class="wrap center">
-    <h2 class="headline reveal">Вы видите всё.<br><span class="muted">И можете передумать.</span></h2>
-    <p class="lede reveal d1">Два правила, после которых оставлять питомца у незнакомых людей уже не страшно.</p>
-  </div>
-  <div class="wide">
-    <div class="care">
-      <div class="cam reveal">
-        <img src="images/scissors.jpg" alt="Вид с камеры в зале: мастер стрижёт белую собачку" loading="lazy">
-        <div class="live"><span class="dot"></span>ПРЯМОЙ ЭФИР</div>
-        <div class="timer" id="camTimer">00:42:17</div>
-        <div class="txt"><h3>Смотрите стрижку онлайн.</h3><p>В каждом зале стоит камера. Когда питомец у мастера, мы присылаем вам ссылку: смотрите с телефона, как его моют, сушат и стригут.</p></div>
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="promo reveal">
+      <div class="txt">
+        <span class="chip">★ для новых клиентов</span>
+        <div><h2>первый визит −15%</h2><p>Покровка, 17, у Чистых прудов. Скажите при записи, что вы у нас впервые.</p></div>
+        <a href="#book" class="btn light" style="align-self:flex-start">записаться <span class="arrow" style="background:var(--teal-lt)"><svg viewBox="0 0 14 14" fill="none" stroke="#3d6461" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></a>
       </div>
-      <div class="fix reveal d1">
-        <div class="days">3 <small>дня</small></div>
-        <div><h3>На бесплатные правки.</h3><p>Дома заметили, что где-то неровно или хочется короче? Приходите в течение трёх дней, поправим без записи и без доплаты.</p></div>
+      <img src="images/white-face.jpg" alt="Белая пушистая собака" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2 class="title">о нас</h2>
+      <p><b>«Хвост трубой» — небольшой груминг-салон в центре Москвы.</b> Стрижём собак и кошек, держим маленькую гостиницу и детский сад.</p>
+      <p>В зале всегда один питомец, поэтому никто не ждёт в клетке и не нервничает из-за соседей. Мастер работает спокойно и без спешки.</p>
+      <div class="facts"><div><b>1</b><span>питомец за раз</span></div><div><b>3</b><span>мастера</span></div><div><b>10–21</b><span>каждый день</span></div></div>
+    </div>
+    <div class="about-photo reveal"><img src="images/brushing.jpg" alt="Мастер расчёсывает белого шпица" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2 class="title reveal">почему к нам</h2>
+    <div class="why">
+      <div class="why-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3d6461" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="m16 10 6-3v10l-6-3"/></svg></div>
+        <h3>онлайн-камера</h3>
+        <p>Пока питомец у мастера, присылаем ссылку на камеру в зале. Смотрите с телефона, как его моют и стригут.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3d6461" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+        <h3>3 дня на правки</h3>
+        <p>Дома заметили, что где-то неровно? Приходите в течение трёх дней, поправим бесплатно и без записи.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3d6461" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V9l2-4h10l3 4h3v7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <h3>зоотакси</h3>
+        <p>Заберём питомца у двери и привезём обратно. От 900 ₽ туда и обратно в пределах Садового кольца.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec gray">
-  <div class="wrap center">
-    <h2 class="headline reveal">Маленький салон.<br><span class="muted">Большое внимание.</span></h2>
-  </div>
-  <div class="wide">
-    <div class="bento">
-      <div class="tile t-gold reveal">
-        <img src="images/golden.jpg" alt="Золотистый пёс на чёрном фоне" loading="lazy">
-        <div class="txt"><h3>Любые породы.</h3><p>От йорка до ньюфаундленда. Тримминг терьеров вручную.</p></div>
-      </div>
-      <div class="tile t-cat reveal d1">
-        <img src="images/cat-dark.jpg" alt="Тёмная кошка с жёлтыми глазами" loading="lazy">
-        <div class="txt"><h3>Кошкам отдельная комната.</h3><p>Тихо, без собак за стенкой и без успокоительных.</p></div>
-      </div>
-      <div class="tile t-num reveal"><div class="big-num" data-count="1">1</div><div><h3>питомец за раз</h3><p>Никто не ждёт в клетке.</p></div></div>
-      <div class="tile t-num reveal d1"><div class="big-num"><span data-count="3">3</span></div><div><h3>мастера</h3><p>Со стажем от 4 до 9 лет.</p></div></div>
-      <div class="tile t-num reveal d2"><div class="big-num"><span data-count="90">90</span><small> мин</small></div><div><h3>в среднем</h3><p>на маленькую собаку.</p></div></div>
-    </div>
+<section>
+  <div class="wrap pets">
+    <a href="#prices" class="pet reveal" data-go="0"><img src="images/scissors.jpg" alt="Стрижка белой собачки" loading="lazy"><div class="bar"><h3>услуги для собак</h3><span class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="#3d6461" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></div></a>
+    <a href="#cats" class="pet reveal"><img src="images/cat.jpg" alt="Мастер расчёсывает пушистую кошку" loading="lazy" style="object-position:40% 50%"><div class="bar"><h3>услуги для кошек</h3><span class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="#3d6461" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></div></a>
   </div>
 </section>
 
-<section class="sec" id="prices">
-  <div class="wrap center">
-    <h2 class="headline reveal">Цены.<br><span class="muted">Понятные заранее.</span></h2>
-    <p class="lede reveal d1">Выберите размер собаки. Точную сумму мастер назовёт до начала работы.</p>
-    <div class="seg reveal d2" role="group" aria-label="Размер собаки" id="seg">
-      <span class="thumb" id="segThumb"></span>
-      <button type="button" data-size="0" aria-pressed="true">До 10 кг</button>
+<section id="prices" class="soft">
+  <div class="wrap">
+    <h2 class="title reveal">цены</h2>
+    <div class="sizes" role="group" aria-label="Размер собаки">
+      <button type="button" data-size="0" aria-pressed="true">до 10 кг</button>
       <button type="button" data-size="1" aria-pressed="false">10–25 кг</button>
-      <button type="button" data-size="2" aria-pressed="false">От 25 кг</button>
+      <button type="button" data-size="2" aria-pressed="false">от 25 кг</button>
     </div>
-    <div class="price-grid">
-      <div class="pcard reveal"><div class="kind">Собаки</div><h3>Комплекс</h3><p class="what">Мытьё, сушка, стрижка, когти и уши.</p><div class="amount" data-prices="2 700|3 600|4 800">2 700 <small>₽</small></div></div>
-      <div class="pcard reveal d1"><div class="kind">Собаки</div><h3>Гигиена</h3><p class="what">Мытьё, лапы, мордочка и живот.</p><div class="amount" data-prices="1 700|2 200|2 900">1 700 <small>₽</small></div></div>
-      <div class="pcard reveal d2"><div class="kind">Терьеры</div><h3>Тримминг</h3><p class="what">Ручное выщипывание жёсткой шерсти.</p><div class="amount" data-prices="3 400|4 200|по записи">3 400 <small>₽</small></div></div>
-    </div>
-    <div class="extras reveal">
-      <div><b>2 900 ₽</b>Кошка: мытьё и вычёсывание</div>
-      <div><b>3 200 ₽</b>Кошка: стрижка «под льва»</div>
-      <div><b>500 ₽</b>Когти, без записи</div>
-      <div><b>от 800 ₽</b>Колтуны</div>
-    </div>
-    <p class="fine">Скидка 15% на первый визит действует на любую услугу. Оплата картой или переводом.</p>
-  </div>
-</section>
-
-<section class="taxi" id="taxi">
-  <div class="taxi-head">
-    <h2 class="headline reveal" style="color:#f5f5f7">Зоотакси.<br><span class="muted">Туда и обратно.</span></h2>
-    <p class="lede reveal d1" style="margin:20px auto 0">Заберём питомца у двери и привезём домой чистым. Вам не нужно ни ехать, ни искать парковку в центре.</p>
-  </div>
-  <div class="taxi-media"><img src="images/car.jpg" alt="Спаниель смотрит из окна машины" id="taxiImg" loading="lazy"></div>
-  <div class="taxi-body">
-    <div class="wrap">
-      <div class="zones">
-        <div class="zone reveal"><b>900 ₽</b><span>внутри Садового кольца</span></div>
-        <div class="zone reveal d1"><b>1 400 ₽</b><span>до Третьего транспортного</span></div>
-        <div class="zone reveal d2"><b>2 200 ₽</b><span>до МКАД</span></div>
+    <div class="price-cols">
+      <div class="plist reveal">
+        <h3>собаки</h3>
+        <div class="row"><span>Комплекс<small>мытьё, сушка, стрижка, когти, уши</small></span><span class="p" data-prices="2 700|3 600|4 800">2 700 ₽</span></div>
+        <div class="row"><span>Гигиена<small>мытьё, лапы, мордочка, живот</small></span><span class="p" data-prices="1 700|2 200|2 900">1 700 ₽</span></div>
+        <div class="row"><span>Тримминг<small>для терьеров и шнауцеров</small></span><span class="p" data-prices="3 400|4 200|по записи">3 400 ₽</span></div>
+        <div class="row"><span>Вычёсывание подшёрстка</span><span class="p" data-prices="1 900|2 600|3 500">1 900 ₽</span></div>
       </div>
-      <div class="how">
-        <div class="reveal"><b>Отметьте галочку</b>в заявке или скажите по телефону.</div>
-        <div class="reveal d1"><b>Водитель позвонит</b>за 20 минут и заберёт у двери или у консьержа.</div>
-        <div class="reveal d2"><b>Привезём обратно</b>туда же, а фото пришлём ещё из салона.</div>
+      <div class="plist reveal" id="cats">
+        <h3>кошки</h3>
+        <div class="row"><span>Мытьё и вычёсывание</span><span class="p">2 900 ₽</span></div>
+        <div class="row"><span>Стрижка «под льва»</span><span class="p">3 200 ₽</span></div>
+        <div class="row"><span>Колтуны</span><span class="p">от 800 ₽</span></div>
+        <h3>всем</h3>
+        <div class="row"><span>Когти, без записи</span><span class="p">500 ₽</span></div>
+        <div class="row"><span>Чистка ушей</span><span class="p">300 ₽</span></div>
       </div>
     </div>
+    <p class="note">Точную цену мастер назовёт до начала работы. Оплата картой или переводом.</p>
   </div>
 </section>
 
-<section class="sec" id="stay">
-  <div class="wrap center">
-    <h2 class="headline reveal">Уезжаете?<br><span class="muted">Оставьте его у нас.</span></h2>
-    <p class="lede reveal d1">Гостиница на время отпуска и детский сад на рабочий день. В том же салоне, с теми же мастерами, которых питомец уже знает.</p>
-  </div>
-  <div class="wide">
-    <div class="stay">
-      <article class="stay-card reveal">
-        <div class="ph"><img src="images/sleep.jpg" alt="Щенок ретривера спит на мягкой лежанке" loading="lazy"></div>
-        <div class="body">
-          <div class="kind">Гостиница</div>
-          <h3>Как дома, пока вас нет.</h3>
-          <ul>
-            <li>Своя лежанка, а не вольер</li>
-            <li>Три прогулки в день по скверам у Чистых прудов</li>
-            <li>Корм ваш или наш, по вашему расписанию</li>
-            <li>Фото и видео каждый вечер</li>
-          </ul>
-          <div class="cost"><b>2 200 <small>₽ за сутки</small></b><a href="#book" class="more">Забронировать</a></div>
-        </div>
-      </article>
-      <article class="stay-card reveal d1">
-        <div class="ph"><img src="images/play.jpg" alt="Две собаки играют с теннисным мячом" loading="lazy"></div>
-        <div class="body">
-          <div class="kind">Детский сад</div>
-          <h3>Пока вы на работе.</h3>
-          <ul>
-            <li>С 9 до 21, можно на полдня</li>
-            <li>Игры в небольшой группе по размеру и характеру</li>
-            <li>Отдых после обеда, прогулка вечером</li>
-            <li>Зоотакси утром и вечером со скидкой 30%</li>
-          </ul>
-          <div class="cost"><b>1 500 <small>₽ за день</small></b><a href="#book" class="more">Записать</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec gray" id="team" style="padding-bottom:100px">
-  <div class="wide">
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap">
-      <h2 class="headline reveal">Мастера.<br><span class="muted">И их любимые клиенты.</span></h2>
-      <div class="rail-ctl"><button type="button" aria-label="Назад" data-dir="-1"><svg viewBox="0 0 16 16" fill="none" stroke="#1d1d1f" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" aria-label="Вперёд" data-dir="1"><svg viewBox="0 0 16 16" fill="none" stroke="#1d1d1f" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></button></div>
-    </div>
-  </div>
-  <div class="rail" id="rail">
-    <article class="card"><img src="images/white-face.jpg" alt="Белая пушистая собака" loading="lazy"><div class="txt"><div class="role">с 2016 года</div><h3>Ольга</h3><p>Шпицы, пудели, бишоны. Находит подход к тем, кто не даёт трогать лапы.</p></div></article>
-    <article class="card"><img src="images/brushing.jpg" alt="Мастер расчёсывает шпица" loading="lazy" style="object-position:40% 50%"><div class="txt"><div class="role">тримминг с 2019</div><h3>Наталья</h3><p>Шнауцеры, терьеры, дудлы. Знает, почему жёсткую шерсть не стригут машинкой.</p></div></article>
-    <article class="card"><img src="images/cocker-dryer.jpg" alt="Спаниеля сушат феном" loading="lazy"><div class="txt"><div class="role">с 2021 года</div><h3>Дмитрий</h3><p>Крупные собаки и кошки. Он же водит наше зоотакси.</p></div></article>
-    <article class="card"><img src="images/cat.jpg" alt="Мастер расчёсывает пушистую кошку" loading="lazy" style="object-position:40% 50%"><div class="txt"><div class="role">для кошек</div><h3>Тихая комната</h3><p>Отдельный зал, мягкий свет и никаких собак за стенкой.</p></div></article>
-  </div>
-</section>
-
-<section class="sec" id="reviews">
-  <div class="wrap center">
-    <h2 class="headline reveal">Что говорят<br><span class="muted">хозяева.</span></h2>
-  </div>
+<section id="extra">
   <div class="wrap">
-    <div class="quotes">
-      <div class="quote reveal"><div class="stars">★★★★★</div><p>Раньше после стрижки шпиц сутки сидел под диваном. Отсюда выходит довольный.</p><div class="who">Марина, шпиц Бублик</div></div>
-      <div class="quote reveal d1"><div class="stars">★★★★★</div><p>Первые, кто сказал, что шнауцера надо триммингом. Через полгода шерсть стала как надо.</p><div class="who">Алексей</div></div>
-      <div class="quote reveal"><div class="stars">★★★★★</div><p>Кошку с колтунами в двух местах не взяли. Здесь постригли без наркоза за полтора часа.</p><div class="who">Екатерина</div></div>
-      <div class="quote reveal d1"><div class="stars">★★★★☆</div><p>Хаски забрали из дома и привезли чистого и сухого. Записываться приходится за неделю.</p><div class="who">Игорь</div></div>
+    <h2 class="title reveal">ещё у нас есть</h2>
+    <div class="bars">
+      <a href="#book" class="sbar reveal"><span class="ph"><img src="images/sleep.jpg" alt="" loading="lazy"></span><span class="grow"><h3>гостиница</h3><p>Своя лежанка, три прогулки в день, фото каждый вечер.</p></span><span class="cost">2 200 ₽ / сутки</span><span class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="#3d6461" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></a>
+      <a href="#book" class="sbar reveal"><span class="ph"><img src="images/play.jpg" alt="" loading="lazy"></span><span class="grow"><h3>детский сад</h3><p>С 9 до 21, игры в небольшой группе, прогулка вечером.</p></span><span class="cost">1 500 ₽ / день</span><span class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="#3d6461" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></a>
+      <a href="#book" class="sbar reveal"><span class="ph"><img src="images/car.jpg" alt="" loading="lazy" style="object-position:50% 30%"></span><span class="grow"><h3>зоотакси</h3><p>До ТТК 1 400 ₽, до МКАД 2 200 ₽. Цена туда и обратно.</p></span><span class="cost">от 900 ₽</span><span class="arrow"><svg viewBox="0 0 14 14" fill="none" stroke="#3d6461" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<section class="sec gray" id="faq">
-  <div class="wrap center">
-    <h2 class="headline reveal">Вопросы.</h2>
-  </div>
+<section id="team" class="soft">
   <div class="wrap">
+    <h2 class="title reveal">наши мастера</h2>
+    <div class="team">
+      <div class="master reveal"><img src="images/hero-poodle.jpg" alt="Белый пудель после стрижки" loading="lazy" style="object-position:55% 40%"><div class="b"><h3>ольга</h3><div class="since">стрижёт с 2016 года</div><p>Шпицы, пудели, бишоны. Находит подход к тем, кто не даёт трогать лапы.</p></div></div>
+      <div class="master reveal"><img src="images/golden.jpg" alt="Золотистый пёс" loading="lazy"><div class="b"><h3>наталья</h3><div class="since">тримминг с 2019 года</div><p>Шнауцеры, терьеры, дудлы. Жёсткую шерсть выщипывает руками.</p></div></div>
+      <div class="master reveal"><img src="images/cocker-dryer.jpg" alt="Спаниеля сушат феном" loading="lazy" style="object-position:50% 30%"><div class="b"><h3>дмитрий</h3><div class="since">с 2021 года</div><p>Крупные собаки и кошки. Он же водит наше зоотакси.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="title reveal">отзывы</h2>
+    <div class="reviews">
+      <div class="review reveal"><div class="stars">★★★★★</div><p>Раньше после стрижки шпиц сутки сидел под диваном. Отсюда выходит довольный, а я смотрю на него по камере.</p><div class="who">марина и бублик</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>Первые, кто сказал, что шнауцера надо триммингом. Через полгода шерсть стала как надо.</p><div class="who">алексей</div></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>Хаски забрали из дома и привезли чистого и сухого. Записываться приходится за неделю.</p><div class="who">игорь</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2 class="title reveal">вопросы</h2>
     <div class="faq">
       <details><summary>Сколько длится стрижка?</summary><p>Маленькая собака около полутора часов, крупная с подшёрстком до трёх. Напишем, когда можно забирать.</p></details>
       <details><summary>Даёте успокоительное?</summary><p>Нет. Если питомец совсем не даётся, остановимся и пригласим ещё раз. Второй визит бесплатный.</p></details>
-      <details><summary>Собака поедет в зоотакси одна?</summary><p>Да, большинство собак переносят дорогу спокойно. Если ваша боится машины, в первый раз лучше привезите её сами.</p></details>
-      <details><summary>Можно посмотреть, как стригут?</summary><p>Да. Пока питомец у мастера, мы присылаем ссылку на камеру в зале. Смотрите сколько хотите, с телефона или компьютера.</p></details>
-      <details><summary>Что, если стрижка не понравилась?</summary><p>Приходите в течение трёх дней, поправим бесплатно и без записи.</p></details>
+      <details><summary>Можно посмотреть, как стригут?</summary><p>Да, пришлём ссылку на камеру в зале на время стрижки.</p></details>
       <details><summary>Что взять с собой?</summary><p>Ветпаспорт с прививкой от бешенства, без неё не примем. Покормите питомца часа за три до визита.</p></details>
     </div>
   </div>
 </section>
 
-<section class="sec" id="book">
-  <div class="wrap center">
-    <h2 class="headline reveal">Запишите питомца.<br><span class="muted">Перезвоним за час.</span></h2>
-  </div>
-  <div class="wide">
+<section id="book">
+  <div class="wrap">
+    <h2 class="title reveal">записаться</h2>
     <div class="book">
-      <div class="book-photo reveal"><img src="images/pom-towel.jpg" alt="Шпиц в розовом полотенце" loading="lazy" style="object-position:55% 40%"><div class="badge"><b>−15%</b><span>на первый визит</span></div></div>
-      <form class="reveal d1" action="https://formsubmit.co/hvosttruboi@info.ru" method="POST">
-        <h3>Онлайн-запись</h3>
+      <form class="reveal" action="https://formsubmit.co/hvosttruboi@info.ru" method="POST">
+        <h3>онлайн-запись</h3>
         <input type="hidden" name="_subject" value="Новая заявка с сайта «Хвост трубой»">
         <input type="hidden" name="_captcha" value="false">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="field"><input id="f-name" type="text" name="Имя" placeholder=" " required autocomplete="name"><label for="f-name">Ваше имя</label></div>
-        <div class="field"><input id="f-tel" type="tel" name="Телефон" placeholder=" " required autocomplete="tel"><label for="f-tel">Телефон</label></div>
-        <div class="field"><select id="f-pet" name="Питомец"><option>Собака</option><option>Кошка</option></select><label for="f-pet">Кто придёт</label></div>
-        <div class="field"><input id="f-breed" type="text" name="Порода и вес" placeholder=" "><label for="f-breed">Порода и примерный вес</label></div>
-        <div class="row2">
-          <div class="field"><input id="f-date" type="date" name="Желаемая дата"><label for="f-date" class="up">Дата</label></div>
-          <div class="field"><select id="f-time" name="Время"><option>Утро, 10–13</option><option>День, 13–17</option><option>Вечер, 17–19</option></select><label for="f-time">Время</label></div>
+        <label>Ваше имя<input type="text" name="Имя" required autocomplete="name"></label>
+        <label>Телефон<input type="tel" name="Телефон" required autocomplete="tel"></label>
+        <div class="two">
+          <label>Что нужно<select name="Услуга"><option>Груминг собаки</option><option>Груминг кошки</option><option>Гостиница</option><option>Детский сад</option><option>Бесплатная правка</option></select></label>
+          <label>Порода и вес<input type="text" name="Порода и вес" placeholder="шпиц, 3 кг"></label>
         </div>
-        <div class="field"><select id="f-svc" name="Услуга"><option>Груминг</option><option>Гостиница</option><option>Детский сад</option><option>Бесплатная правка</option></select><label for="f-svc">Что нужно</label></div>
-        <label class="check"><input type="checkbox" name="Забрать и привезти" value="да"> Нужно зоотакси туда и обратно</label>
-        <button type="submit" class="pill big">Отправить заявку</button>
-        <p class="small">Или позвоните: <a href="tel:+79254575119">+7 925 457-51-19</a>. Отправляя заявку, вы соглашаетесь на обработку персональных данных.</p>
+        <div class="two">
+          <label>Дата<input type="date" name="Дата"></label>
+          <label>Время<select name="Время"><option>Утро, 10–13</option><option>День, 13–17</option><option>Вечер, 17–19</option></select></label>
+        </div>
+        <label class="check"><input type="checkbox" name="Зоотакси" value="да"> Нужно зоотакси туда и обратно</label>
+        <button type="submit" class="btn">отправить заявку</button>
+        <p class="small">Отправляя заявку, вы соглашаетесь на обработку персональных данных.</p>
       </form>
+      <div class="contacts reveal" id="contacts">
+        <h3>контакты</h3>
+        <div class="item"><b>адрес</b>Москва, ул. Покровка, 17, вход со двора<br>м. Чистые пруды, Китай-город</div>
+        <div class="item"><b>телефон</b><a href="tel:+79254575119">+7 925 457-51-19</a></div>
+        <div class="item"><b>почта</b><a href="mailto:hvosttruboi@info.ru">hvosttruboi@info.ru</a></div>
+        <div class="item"><b>часы работы</b>Каждый день 10:00–21:00</div>
+        <div class="bonus"><b>5% баллами</b>Возвращаем с каждого визита. Ими можно оплатить до половины следующего.</div>
+      </div>
     </div>
-    <div class="bonus reveal"><div class="coin">5%</div><div><b>Возвращаем 5% баллами с каждого визита.</b><span>Ими можно оплатить до половины следующей стрижки, гостиницы или детского сада. Баллы видны в заявке по номеру телефона.</span></div></div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wide">
-    <div class="f-top">
-      <div><b>Хвост трубой</b>Груминг для собак и кошек<br>в центре Москвы</div>
-      <div><b>Адрес</b>ул. Покровка, 17, вход со двора<br>м. Чистые пруды, Китай-город</div>
-      <div><b>Часы</b>Каждый день 10:00–21:00<br>Последняя запись в 19:00</div>
-      <div><b>Связь</b><a href="tel:+79254575119">+7 925 457-51-19</a><br><a href="mailto:hvosttruboi@info.ru">hvosttruboi@info.ru</a></div>
-    </div>
+  <div class="wrap">
+    <div>© Хвост трубой, груминг на Покровке</div>
     <p class="credits">Учебный проект: адрес, мастера и отзывы вымышлены. Фото с Unsplash:
-      <a href="https://unsplash.com/photos/AK3pMamtqko" target="_blank" rel="noopener">@kristinokarlsen</a>,
-      <a href="https://unsplash.com/photos/nBlI5_DhO1I" target="_blank" rel="noopener">@ahmerkalam</a>,
-      <a href="https://unsplash.com/photos/xPksRdTg2vQ" target="_blank" rel="noopener">@kkrut</a>,
-      <a href="https://unsplash.com/photos/s1cbq_XroX0" target="_blank" rel="noopener">@neakasa</a>,
-      <a href="https://unsplash.com/photos/9q8gq7IH5dM" target="_blank" rel="noopener">@davca71</a>,
-      <a href="https://unsplash.com/photos/dHIRbh9En6I" target="_blank" rel="noopener">@boney</a>,
-      <a href="https://unsplash.com/photos/fP_3IYhtsos" target="_blank" rel="noopener">@nspm</a>,
-      <a href="https://unsplash.com/photos/_-QQuvAwQ-0" target="_blank" rel="noopener">@jasanmiguel</a>,
-      <a href="https://unsplash.com/photos/LpK2xddrElI" target="_blank" rel="noopener">@stbuddyp</a>,
       <a href="https://unsplash.com/photos/ZVdZw2p08y4" target="_blank" rel="noopener">@hayffield</a>,
+      <a href="https://unsplash.com/photos/fP_3IYhtsos" target="_blank" rel="noopener">@nspm</a>,
+      <a href="https://unsplash.com/photos/dHIRbh9En6I" target="_blank" rel="noopener">@boney</a>,
+      <a href="https://unsplash.com/photos/LpK2xddrElI" target="_blank" rel="noopener">@stbuddyp</a>,
       <a href="https://unsplash.com/photos/4y7030O1XPQ" target="_blank" rel="noopener">@rebaspike</a>,
       <a href="https://unsplash.com/photos/rzzJan1emGM" target="_blank" rel="noopener">@flo_raw</a>,
-      <a href="https://unsplash.com/photos/TpX6xxIO-QM" target="_blank" rel="noopener">@davotibarna</a>.
+      <a href="https://unsplash.com/photos/TpX6xxIO-QM" target="_blank" rel="noopener">@davotibarna</a>,
+      <a href="https://unsplash.com/photos/_-QQuvAwQ-0" target="_blank" rel="noopener">@jasanmiguel</a>,
+      <a href="https://unsplash.com/photos/AK3pMamtqko" target="_blank" rel="noopener">@kristinokarlsen</a>,
+      <a href="https://unsplash.com/photos/nBlI5_DhO1I" target="_blank" rel="noopener">@ahmerkalam</a>,
+      <a href="https://unsplash.com/photos/ndyLOhEEFuQ" target="_blank" rel="noopener">@neakasa</a>.
     </p>
   </div>
 </footer>
 
 <script>
 (function () {
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var root = document.documentElement;
-
-  /* появление первого экрана */
-  var heroImg = document.querySelector('#heroPhoto img');
-  function go() { requestAnimationFrame(function () { document.body.classList.add('loaded'); }); }
-  if (heroImg.complete) go(); else { heroImg.addEventListener('load', go); setTimeout(go, 1500); }
-
-  /* манифест: разбиваем на слова */
-  var man = document.getElementById('manifest');
-  var hiWords = ['спокойными.', 'красивыми.'];
-  man.innerHTML = man.textContent.trim().split(/\s+/).map(function (w) {
-    return '<span class="w' + (hiWords.indexOf(w.replace(/^И\s*/, '').toLowerCase()) > -1 ? ' hi' : '') + '">' + w + '</span>';
-  }).join(' ');
-  var words = man.querySelectorAll('.w');
-
-  var nav = document.getElementById('nav');
-  var hero = document.getElementById('hero');
-  var heroPhoto = document.getElementById('heroPhoto');
-  var heroCopy = document.getElementById('heroCopy');
-  var taxiImg = document.getElementById('taxiImg');
-  var darkZones = [hero, document.querySelector('.manifest'), document.getElementById('taxi'), document.getElementById('care')];
-
-  function onScroll() {
-    var vh = window.innerHeight, y = window.scrollY;
-
-    /* навигация: тёмная над тёмными блоками */
-    var overDark = darkZones.some(function (el) { var r = el.getBoundingClientRect(); return r.top <= 24 && r.bottom >= 24; });
-    nav.classList.toggle('light', !overDark);
-
-    if (reduce) { words.forEach(function (w) { w.classList.add('on'); }); return; }
-
-    /* первый экран: фото уменьшается и скругляется, текст уходит вверх */
-    var hr = hero.getBoundingClientRect();
-    var p = Math.min(Math.max(-hr.top / (hero.offsetHeight - vh), 0), 1);
-    var s = 1 - p * 0.14;
-    heroPhoto.style.transform = 'scale(' + s + ')';
-    heroPhoto.style.borderRadius = (p * 40) + 'px';
-    heroPhoto.style.overflow = 'hidden';
-    heroCopy.style.transform = 'translateY(' + (-p * 120) + 'px)';
-    heroCopy.style.opacity = 1 - p * 1.6;
-
-    /* манифест: слова загораются по мере прокрутки */
-    var mr = man.getBoundingClientRect();
-    var mp = Math.min(Math.max((vh * 0.85 - mr.top) / (mr.height + vh * 0.35), 0), 1);
-    var lit = Math.round(mp * words.length);
-    words.forEach(function (w, i) { w.classList.toggle('on', i < lit); });
-
-    /* зоотакси: параллакс */
-    if (taxiImg) {
-      var tr = taxiImg.parentElement.getBoundingClientRect();
-      if (tr.bottom > 0 && tr.top < vh) taxiImg.style.transform = 'translateY(' + (tr.top * -0.12) + 'px)';
-    }
-  }
-  var ticking = false;
-  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(function () { onScroll(); ticking = false; }); } }, { passive: true });
-  window.addEventListener('resize', onScroll);
-  onScroll();
-
-  /* появление блоков */
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
 
-  /* процесс: смена фото по шагам */
-  var steps = document.querySelectorAll('.step');
-  var pImgs = document.querySelectorAll('#pMedia img');
-  var pTag = document.getElementById('pTag');
-  var sio = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      var i = +e.target.dataset.i;
-      steps.forEach(function (s) { s.classList.toggle('on', s === e.target); });
-      pImgs.forEach(function (im, k) { im.classList.toggle('on', k === i); });
-      pTag.textContent = 'Шаг ' + (i + 1) + ' из ' + steps.length;
-    });
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  steps.forEach(function (s) { sio.observe(s); });
-
-  /* счётчики */
-  var cio = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      cio.unobserve(e.target);
-      var end = +e.target.dataset.count, t0 = null;
-      if (reduce || end < 2) return;
-      function tick(t) { if (!t0) t0 = t; var k = Math.min((t - t0) / 1400, 1); k = 1 - Math.pow(1 - k, 3); e.target.textContent = Math.round(end * k); if (k < 1) requestAnimationFrame(tick); }
-      requestAnimationFrame(tick);
-    });
-  }, { threshold: 0.6 });
-  document.querySelectorAll('[data-count]').forEach(function (el) { cio.observe(el); });
-
-  /* переключатель размера */
-  var seg = document.getElementById('seg'), thumb = document.getElementById('segThumb');
-  var segBtns = seg.querySelectorAll('button');
-  function placeThumb(btn) { thumb.style.width = btn.offsetWidth + 'px'; thumb.style.transform = 'translateX(' + (btn.offsetLeft - 4) + 'px)'; }
-  segBtns.forEach(function (btn) {
+  var btns = document.querySelectorAll('.sizes button');
+  btns.forEach(function (btn) {
     btn.addEventListener('click', function () {
       var i = +btn.dataset.size;
-      segBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn); });
-      placeThumb(btn);
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn); });
       document.querySelectorAll('[data-prices]').forEach(function (el) {
-        el.classList.add('swap');
-        setTimeout(function () {
-          var v = el.dataset.prices.split('|')[i];
-          el.innerHTML = /\d/.test(v) ? v + ' <small>₽</small>' : v;
-          el.classList.remove('swap');
-        }, 200);
+        var v = el.dataset.prices.split('|')[i];
+        el.textContent = /\d/.test(v) ? v + ' ₽' : v;
       });
     });
-  });
-  function initThumb() { placeThumb(seg.querySelector('[aria-pressed="true"]')); }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(initThumb);
-  window.addEventListener('resize', initThumb); initThumb();
-
-  /* таймер «прямого эфира» */
-  var camT = document.getElementById('camTimer'), sec = 42 * 60 + 17;
-  setInterval(function () { sec++; var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), x = sec % 60;
-    camT.textContent = [h, m, x].map(function (n) { return n < 10 ? '0' + n : n; }).join(':'); }, 1000);
-
-  /* лента мастеров */
-  var rail = document.getElementById('rail');
-  document.querySelectorAll('.rail-ctl button').forEach(function (b) {
-    b.addEventListener('click', function () { rail.scrollBy({ left: +b.dataset.dir * (rail.querySelector('.card').offsetWidth + 20), behavior: reduce ? 'auto' : 'smooth' }); });
   });
 })();
 </script>
