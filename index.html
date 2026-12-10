@@ -267,7 +267,7 @@ footer .title{color:var(--peach)}
 .mnav a.sub{padding-left:28px}
 .pet .from{display:block;color:#fff;opacity:.9;font-size:14px;margin-top:4px}
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
-.svc{background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;scroll-margin-top:100px}
+.svc{background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .svc .ph{aspect-ratio:16/10;overflow:hidden}
 .svc .ph img{width:100%;height:100%;object-fit:cover}
 .svc .body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -307,7 +307,6 @@ form label i{color:#c0563f;font-style:normal}
 .fcard .route{display:inline-flex;margin-top:10px;background:#fff;color:var(--teal);border-radius:99px;padding:8px 16px;font-weight:700;font-size:13px;text-decoration:none}
 .fcard .route:hover{text-decoration:none;background:#eef3f3}
 .mcta{display:none}
-section[id],article[id],footer[id]{scroll-margin-top:96px}
 @media (max-width:1100px){.dd{display:none}}
 @media (max-width:860px){
   .svc-grid{grid-template-columns:1fr}
@@ -316,13 +315,13 @@ section[id],article[id],footer[id]{scroll-margin-top:96px}
   .mcta{display:flex;position:fixed;z-index:40;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));justify-content:center;align-items:center;min-height:54px;background:var(--grad);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:18px;box-shadow:0 10px 30px rgba(36,57,60,.3);transition:transform .3s ease,opacity .3s}
   .mcta.hide{transform:translateY(140%);opacity:0;pointer-events:none}
   footer{padding-bottom:100px}
-  section[id],article[id],footer[id]{scroll-margin-top:84px}
+  html{scroll-padding-top:70px}
 }
 @media (max-width:560px){
   .hero-card img{object-position:44% 22%}
   .hero-bottom{flex-direction:column;align-items:stretch;gap:18px}
   .hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .hero .actions .btn{padding:14px 10px;font-size:14px}
+  .hero .actions .btn{padding:14px 8px;font-size:13.5px;white-space:nowrap}
   .hero h1{font-size:clamp(30px,8.6vw,40px)}
   .hero-card{height:78vh;min-height:520px}
   .ptabs{display:flex}
