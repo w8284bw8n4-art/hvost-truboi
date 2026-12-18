@@ -55,6 +55,8 @@ p{margin:0}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.g5 .box{padding:18px 18px}
 .box{background:var(--soft);border-radius:22px;padding:22px 24px}
 .box h3{font-size:18px;color:var(--teal);margin-bottom:8px}
 .box p,.box li{font-size:14px;line-height:1.65}
@@ -113,7 +115,7 @@ tr.total td{font-weight:700;color:var(--teal);border-bottom:0}
   .foot{position:static;margin-top:26px;gap:12px}
   .card{padding-bottom:26px}
   .slide{padding-bottom:72px}
-  .g2,.g3,.g4{grid-template-columns:1fr}
+  .g2,.g3,.g4,.g5{grid-template-columns:1fr}
   .fstep{grid-template-columns:1fr 90px}
   .fstep .fbar{grid-column:1/-1;grid-row:2}
   .dnav{top:auto;bottom:12px;transform:none;width:44px;height:44px}
