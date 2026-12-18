@@ -110,7 +110,9 @@ tr.total td{font-weight:700;color:var(--teal);border-bottom:0}
   body{overflow:auto}
   .slide{padding:64px 12px 40px}
   .card{padding:30px 22px 52px;border-radius:24px}
-  .foot{left:22px;right:22px}
+  .foot{position:static;margin-top:26px;gap:12px}
+  .card{padding-bottom:26px}
+  .slide{padding-bottom:72px}
   .g2,.g3,.g4{grid-template-columns:1fr}
   .fstep{grid-template-columns:1fr 90px}
   .fstep .fbar{grid-column:1/-1;grid-row:2}
