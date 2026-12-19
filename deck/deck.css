@@ -131,3 +131,7 @@ tr.total td{font-weight:700;color:var(--teal);border-bottom:0}
   .slide{position:relative;opacity:1;visibility:visible;transform:none;height:100vh;page-break-after:always;padding:20px}
   .card{box-shadow:none;max-height:none}
 }
+/* компактная таблица ключевых слов */
+table.kw{font-size:13.5px}
+table.kw th,table.kw td{padding:7px 12px}
+table.kw tr.trash td{color:var(--muted)}

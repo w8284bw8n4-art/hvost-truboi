@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../deck/deck.css?v=2">
+<link rel="stylesheet" href="../deck/deck.css?v=3">
 </head>
 <body data-name="Хвост трубой" data-footer="Хвост трубой · для инвестора · учебный проект">
 
@@ -54,8 +54,47 @@
     <div class="g3">
       <div class="box"><h3>Кто клиент</h3><p>Владельцы собак и кошек в центре: мало времени, готовы платить за спокойствие и удобство.</p></div>
       <div class="box"><h3>Почему центр</h3><p>Салон рядом с домом или работой, метро Чистые пруды и Китай-город. Кто далеко — зоотакси от 900 ₽.</p></div>
-      <div class="box"><h3>Что проверить</h3><p>Размер спроса и цены конкурентов в радиусе 3 км: в проекте их не измеряли.</p></div>
+      <div class="box"><h3>Что проверить</h3><p>Спрос оценили по Вордстату (следующие слайды). Цены конкурентов в радиусе 3 км ещё не сравнивали.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="slide" data-title="Спрос: Вордстат">
+  <div class="card">
+    <span class="eyebrow">спрос · оценка Вордстата</span>
+    <h2 class="s-title">Что ищут в Москве: около 125 000 целевых запросов в месяц</h2>
+    <table class="kw">
+      <tr><th>Запрос</th><th class="num">Показов в месяц</th><th>Тип</th><th>Что делаем</th></tr>
+      <tr><td>груминг собак</td><td class="num">≈ 38 000</td><td><span class="tag">ядро</span></td><td>Главная группа объявлений</td></tr>
+      <tr><td>стрижка собак</td><td class="num">≈ 32 000</td><td><span class="tag">ядро</span></td><td>Та же группа, цена от 2 900 ₽ в тексте</td></tr>
+      <tr><td>груминг / стрижка кошек</td><td class="num">≈ 21 000</td><td><span class="tag">ядро</span></td><td>Отдельная группа, конкурентов меньше</td></tr>
+      <tr><td>груминг москва</td><td class="num">≈ 16 000</td><td><span class="tag">ядро</span></td><td>Только с показами в радиусе 3 км</td></tr>
+      <tr><td>стрижка шпица, йорка, пуделя</td><td class="num">≈ 11 000</td><td><span class="tag">порода</span></td><td>Объявление под каждую породу</td></tr>
+      <tr><td>груминг рядом со мной</td><td class="num">≈ 7 500</td><td><span class="tag warn">местный</span></td><td>Карточка в Яндекс Картах</td></tr>
+      <tr><td>груминг центр, Чистые пруды, Китай-город</td><td class="num">≈ 1 200</td><td><span class="tag warn">местный</span></td><td>Самые «горячие»: ставка выше</td></tr>
+      <tr><td>гостиница, передержка собак москва</td><td class="num">≈ 22 000</td><td><span class="tag warn">допродажа</span></td><td>Отдельно, после теста груминга</td></tr>
+      <tr class="trash"><td>груминг курсы, обучение, вакансии</td><td class="num">≈ 14 000</td><td><span class="tag bad">мусор</span></td><td>В минус-слова</td></tr>
+    </table>
+    <p class="note">Цифры — наша примерная оценка (Москва, показов в месяц, широкое соответствие), а не выгрузка из сервиса. Перед запуском рекламы сверить на wordstat.yandex.ru.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Спрос: что это значит">
+  <div class="card">
+    <span class="eyebrow">спрос · вывод</span>
+    <h2 class="s-title">Спроса рядом хватает. Мешает цена клика, а не рынок</h2>
+    <div class="funnel">
+      <div class="fstep"><span>Целевые запросы, Москва</span><div class="fbar" style="width:100%"></div><b>≈ 125 000</b></div>
+      <div class="fstep"><span>В радиусе 3 км (≈ 3%)</span><div class="fbar" style="width:46%"></div><b>≈ 3 800</b></div>
+      <div class="fstep"><span>Клики (CTR 6%)</span><div class="fbar" style="width:30%"></div><b>≈ 230</b></div>
+      <div class="fstep"><span>Заявки (20%)</span><div class="fbar" style="width:18%"></div><b>≈ 46</b></div>
+      <div class="fstep"><span>Клиенты (70%)</span><div class="fbar" style="width:14%"></div><b>≈ 32</b></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi good"><b>≈ 32</b><span>клиента в месяц даёт спрос рядом (окупаемость — 16)</span></div>
+      <div class="kpi bad"><b>10 из 230</b><span>кликов покупаем при цене 20 000 ₽</span></div>
+    </div>
+    <p class="note">Сезонность: пик в мае–июле и в декабре (+20–25%), спад в январе–феврале (−25%). Тест лучше начинать в марте–апреле, чтобы первые выводы пришлись на рост спроса.</p>
   </div>
 </section>
 
@@ -159,6 +198,6 @@
 </main>
 
 <div class="toc" id="toc" role="dialog" aria-modal="true" aria-label="Оглавление"><div class="in"><h2>Оглавление</h2><ol></ol></div></div>
-<script src="../deck/deck.js?v=2"></script>
+<script src="../deck/deck.js?v=3"></script>
 </body>
 </html>
