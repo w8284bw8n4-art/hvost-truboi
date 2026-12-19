@@ -41,6 +41,10 @@
 .sem li{display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:1.45;padding:2px 0;border-bottom:1px dashed #dde5e5}
 .sem li:last-child{border-bottom:0}
 .sem li b{color:var(--teal);white-space:nowrap}
+.sem3{grid-template-columns:repeat(3,1fr)}
+.sem li.est{color:var(--muted)}
+.sem li.est b{color:var(--muted);font-weight:400}
+.sem3 li{font-size:12.5px}
 .calc{display:grid;gap:12px}
 .calc .row{display:grid;gap:12px}
 .calc .c{background:var(--soft);border-radius:18px;padding:14px 16px}
@@ -91,7 +95,7 @@ tr.trash .tag{text-decoration:none}
   .share{display:none}
   th.num{white-space:normal}
   td:first-child b{word-break:break-word}
-  .mp th:nth-child(2),.mp td:nth-child(2),.mp th:nth-child(5),.mp td:nth-child(5),.mp2 th:nth-child(3),.mp2 td:nth-child(3),.mp2 th:nth-child(6),.mp2 td:nth-child(6){display:none}
+  .mp th:nth-child(2),.mp td:nth-child(2),.mp th:nth-child(6),.mp td:nth-child(6),.mp th:nth-child(5),.mp td:nth-child(5),.cv th:nth-child(5),.cv td:nth-child(5),.cv th:nth-child(6),.cv td:nth-child(6),.mp2 th:nth-child(3),.mp2 td:nth-child(3),.mp2 th:nth-child(6),.mp2 td:nth-child(6){display:none}
   .browser iframe{height:52vh}
 }
 @media(max-width:560px){.sem{grid-template-columns:1fr}}
@@ -213,40 +217,36 @@ tr.trash .tag{text-decoration:none}
 </section>
 
 <!-- 07 -->
-<section class="slide" data-title="Поисковые запросы" data-sec="Спрос и экономика">
+<section class="slide" data-title="SEO: спрос по группам" data-sec="Спрос и экономика">
   <div class="card">
-    <span class="eyebrow">спрос · Москва</span>
-    <h2 class="s-title">Поисковые запросы в Москве</h2>
-    <div class="hero-num"><b>64 627</b><span>запросов в месяц по фразам кампании. Это сумма запросов, а не число уникальных клиентов.</span></div>
+    <span class="eyebrow">seo · спрос в Москве</span>
+    <h2 class="s-title">SEO: спрос по группам</h2>
+    <div class="hero-num"><b>64 627</b><span>запросов в месяц в Москве по фразам кампании. Сумма запросов, а не число уникальных клиентов.</span></div>
     <div class="bars">
-      <div class="r"><span>груминг (без «салон»)</span><i style="width:100%"></i><b>36 634</b></div>
-      <div class="r"><span>грумер</span><i style="width:33.3%"></i><b>12 214</b></div>
-      <div class="r"><span>груминг салон</span><i style="width:15.7%"></i><b>5 756</b></div>
-      <div class="r"><span>стрижка собак</span><i style="width:14.2%"></i><b>5 209</b></div>
-      <div class="r"><span>грумминг</span><i style="width:9.6%"></i><b>3 531</b></div>
-      <div class="r"><span>стрижка кошек</span><i style="width:3.5%"></i><b>1 278</b></div>
-      <div class="r"><span>грумминг центр москва</span><i style="width:.5%"></i><b>5</b></div>
+      <div class="r"><span>Груминг: общие запросы</span><i style="width:100%"></i><b>40 165</b></div>
+      <div class="r"><span>Поиск мастера: «грумер»</span><i style="width:30.4%"></i><b>12 214</b></div>
+      <div class="r"><span>Салон</span><i style="width:14.3%"></i><b>5 761</b></div>
+      <div class="r"><span>Стрижка собак</span><i style="width:13%"></i><b>5 209</b></div>
+      <div class="r"><span>Стрижка кошек</span><i style="width:3.2%"></i><b>1 278</b></div>
     </div>
-    <p class="small" style="margin-top:12px">Источник: прогноз бюджета Яндекс Директа, регион Москва, 19.12.2026. Фраза «зоо» (64 072 запроса) не учитывается — она не про груминг.</p>
+    <p class="small" style="margin-top:12px">Источник: прогноз бюджета Яндекс Директа, регион Москва, 19.12.2026 — «примерное количество запросов». Фраза «зоо» (64 072) не учитывается: она не про груминг.</p>
   </div>
 </section>
 
 <!-- 08 -->
-<section class="slide" data-title="Семантическое ядро">
+<section class="slide" data-title="Поисковые запросы по группам">
   <div class="card">
-    <span class="eyebrow">seo · расширение ядра</span>
-    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Длинные запросы для страниц сайта</h2>
-    <div class="sem">
-      <div class="box"><h3>Груминг собак</h3><ul><li>груминг собак москва<b>2 066</b></li><li>груминг собак цены<b>1 683</b></li><li>груминг собак рядом со мной<b>1 428</b></li></ul></div>
-      <div class="box"><h3>Кошки</h3><ul><li>стрижка кошек москва<b>2 619</b></li><li>груминг кошек цены<b>144</b></li><li>груминг кошек центр<b>75</b></li></ul></div>
-      <div class="box"><h3>Стрижка по породам</h3><ul><li>стрижка шпица<b>1 010</b></li><li>стрижка йорка<b>721</b></li><li>стрижка пуделя<b>292</b></li><li>стрижка шпица под мишку<b>167</b></li><li>стрижка мальтипу москва<b>33</b></li></ul></div>
-      <div class="box"><h3>Гигиена и SPA</h3><ul><li>подстричь когти собаке<b>1 781</b></li><li>экспресс-линька собаки<b>98</b></li></ul></div>
-      <div class="box"><h3>Центр и рядом</h3><ul><li>груминг центр москвы<b>764</b></li><li>груминг салон рядом<b>502</b></li><li>груминг басманный район<b>290</b></li></ul></div>
-      <div class="box"><h3>Зоотакси</h3><ul><li>зоотакси москва<b>626</b></li><li>зоотакси для собак в груминг<b>96</b></li></ul></div>
-      <div class="box"><h3>Гостиница и детсад</h3><ul><li>гостиница для собак москва<b>256</b></li><li>передержка собак центр<b>160</b></li><li>гостиница для кошек<b>130</b></li><li>детский сад для собак москва<b>70</b></li></ul></div>
-      <div class="box"><h3>Бережный груминг</h3><ul><li>стрижка кошки без наркоза<b>120</b></li><li>груминг с видеонаблюдением<b>17</b></li></ul></div>
+    <span class="eyebrow">seo · семантическое ядро</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Поисковые запросы по группам</h2>
+    <div class="sem sem3">
+      <div class="box"><h3>Груминг: общие · 40 165</h3><ul><li><span>груминг (без «салон»)</span><b>36 634</b></li><li><span>грумминг</span><b>3 531</b></li><li class="est"><span>груминг собак москва</span><b>≈ 2 100</b></li><li class="est"><span>груминг цены</span><b>≈ 1 700</b></li></ul></div>
+      <div class="box"><h3>Поиск мастера · 12 214</h3><ul><li><span>грумер</span><b>12 214</b></li><li class="est"><span>грумер москва</span><b>≈ 2 400</b></li><li class="est"><span>грумер рядом</span><b>≈ 1 100</b></li><li class="est"><span>грумер для кошек</span><b>≈ 600</b></li></ul></div>
+      <div class="box"><h3>Салон · 5 761</h3><ul><li><span>груминг салон</span><b>5 756</b></li><li><span>грумминг центр москва</span><b>5</b></li><li class="est"><span>груминг салон рядом</span><b>≈ 500</b></li><li class="est"><span>груминг басманный район</span><b>≈ 290</b></li></ul></div>
+      <div class="box"><h3>Стрижка собак · 5 209</h3><ul><li><span>стрижка собак</span><b>5 209</b></li><li class="est"><span>подстричь когти собаке</span><b>≈ 1 800</b></li><li class="est"><span>стрижка шпица</span><b>≈ 1 000</b></li><li class="est"><span>стрижка йорка</span><b>≈ 720</b></li></ul></div>
+      <div class="box"><h3>Стрижка кошек · 1 278</h3><ul><li><span>стрижка кошек</span><b>1 278</b></li><li class="est"><span>вычесать кошку</span><b>≈ 300</b></li><li class="est"><span>груминг кошек цены</span><b>≈ 140</b></li><li class="est"><span>стрижка кошки без наркоза</span><b>≈ 120</b></li></ul></div>
+      <div class="box"><h3>Вопросы · для статей</h3><ul><li class="est"><span>сколько стоит груминг собаки</span></li><li class="est"><span>как часто стричь шпица</span></li><li class="est"><span>можно ли стричь кошку летом</span></li><li class="est"><span>сколько длится груминг</span></li></ul></div>
     </div>
-    <p class="small" style="margin-top:12px">Группы для SEO-страниц и объявлений. Частотности здесь — учебная оценка, в прогноз Директа эти фразы не входили. Сверить в Яндекс Wordstat.</p>
+    <p class="small" style="margin-top:12px">Жирные цифры — прогноз Директа по Москве. «≈» — наша оценка длинных запросов для SEO-страниц, в 64 627 не входят. Сверить в Яндекс Wordstat.</p>
   </div>
 </section>
 
@@ -271,6 +271,29 @@ tr.trash .tag{text-decoration:none}
       </div>
     </div>
     <p class="note">По прогнозу Директа для Москвы клик стоит 40,66 ₽ — в 2 раза дешевле предельных 80 ₽, клиент из рекламы обойдётся ≈ 407 ₽ при пределе 800 ₽. Конверсию 10% из перехода в запись проверяем в первый месяц.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Конверсия: сценарии">
+  <div class="card">
+    <span class="eyebrow">расчёты · конверсия</span>
+    <h2 class="s-title" style="font-size:clamp(24px,2.8vw,34px)">Какой может быть конверсия и что будет с планом</h2>
+    <div class="calc" style="margin-bottom:16px">
+      <div class="row" style="grid-template-columns:repeat(4,1fr)">
+        <div class="c"><span>Показ → клик</span><b>5,84%</b><small>CTR, посчитан по прогнозу Директа</small></div>
+        <div class="c"><span>Клик → заявка</span><b>8–12%</b><small>оценка: цена и запись видны сразу</small></div>
+        <div class="c"><span>Заявка → визит</span><b>≈ 80%</b><small>оценка: часть не дозвонится или передумает</small></div>
+        <div class="c hl"><span>Клик → визит</span><b>6–10%</b><small>8–12% × 80%</small></div>
+      </div>
+    </div>
+    <table class="tight cv">
+      <tr><th>Сценарий</th><th class="num">Клик → визит</th><th class="num">Записи из 1 050 кликов</th><th class="num">Цена клиента</th><th class="num">Кликов на 105 записей</th><th class="num">Бюджет 6-го месяца</th></tr>
+      <tr><td>План</td><td class="num">10%</td><td class="num">105</td><td class="num"><span class="tag">≈ 407 ₽</span></td><td class="num">1 050</td><td class="num">42 693 ₽</td></tr>
+      <tr><td>Средний</td><td class="num">7%</td><td class="num">≈ 74</td><td class="num"><span class="tag">≈ 581 ₽</span></td><td class="num">1 500</td><td class="num">60 990 ₽</td></tr>
+      <tr><td>Осторожный</td><td class="num">5%</td><td class="num">≈ 53</td><td class="num"><span class="tag warn">≈ 813 ₽</span></td><td class="num">2 100</td><td class="num">85 387 ₽</td></tr>
+      <tr><td>Плохой</td><td class="num">3%</td><td class="num">≈ 32</td><td class="num"><span class="tag bad">≈ 1 355 ₽</span></td><td class="num">3 500 &gt; 3 107</td><td class="num">не хватит трафика</td></tr>
+    </table>
+    <p class="note">Конверсию в запись по прогнозу Директа посчитать нельзя — она станет известна только в Метрике после запуска. План выдерживает падение до 5%: трафика хватает, клиент ≈ 813 ₽ всё ещё окупается первым визитом (≈ 1 530 ₽ салону). Ниже 5% — подключаем другие каналы.</p>
   </div>
 </section>
 
@@ -333,18 +356,18 @@ tr.trash .tag{text-decoration:none}
     <span class="eyebrow">медиаплан · прогноз</span>
     <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Прогноз Яндекс Директа для Москвы на месяц</h2>
     <table class="tight mp">
-      <tr><th>Фраза</th><th class="num">Запросы</th><th class="num">Клики</th><th class="num">Цена клика</th><th class="num">Трафик</th><th class="num">Бюджет, ₽</th></tr>
-      <tr><td>груминг -салон</td><td class="num">36 634</td><td class="num">1 631</td><td class="num">39,6 ₽</td><td class="num">62%</td><td class="num">64 587,60</td></tr>
-      <tr><td>грумер</td><td class="num">12 214</td><td class="num">851</td><td class="num">44,5 ₽</td><td class="num">85%</td><td class="num">37 869,50</td></tr>
-      <tr><td>стрижка собак</td><td class="num">5 209</td><td class="num">369</td><td class="num">28,0 ₽</td><td class="num">85%</td><td class="num">10 332,00</td></tr>
-      <tr><td>грумминг</td><td class="num">3 531</td><td class="num">156</td><td class="num">66,8 ₽</td><td class="num">85%</td><td class="num">10 420,80</td></tr>
-      <tr><td>стрижка кошек</td><td class="num">1 278</td><td class="num">89</td><td class="num">27,9 ₽</td><td class="num">85%</td><td class="num">2 483,10</td></tr>
-      <tr><td>груминг салон</td><td class="num">5 756</td><td class="num">9</td><td class="num">63,9 ₽</td><td class="num">9%</td><td class="num">575,10</td></tr>
-      <tr><td>грумминг центр москва</td><td class="num">5</td><td class="num">2</td><td class="num">31,8 ₽</td><td class="num">100%</td><td class="num">63,60</td></tr>
-      <tr class="total"><td>Итого, максимум</td><td class="num">64 627</td><td class="num">3 107</td><td class="num">40,66 ₽</td><td class="num"></td><td class="num">126 331,70</td></tr>
-      <tr class="trash"><td>зоо <span class="tag bad">исключаем</span></td><td class="num">64 072</td><td class="num">460</td><td class="num">20,2 ₽</td><td class="num">62%</td><td class="num">9 292,00</td></tr>
+      <tr><th>Фраза</th><th class="num">Показы</th><th class="num">Клики</th><th class="num">CTR</th><th class="num">Цена клика</th><th class="num">Трафик</th><th class="num">Бюджет, ₽</th></tr>
+      <tr><td>груминг -салон</td><td class="num">30 349</td><td class="num">1 631</td><td class="num">5,37%</td><td class="num">39,6 ₽</td><td class="num">62%</td><td class="num">64 587,60</td></tr>
+      <tr><td>грумер</td><td class="num">10 826</td><td class="num">851</td><td class="num">7,86%</td><td class="num">44,5 ₽</td><td class="num">85%</td><td class="num">37 869,50</td></tr>
+      <tr><td>стрижка собак</td><td class="num">4 436</td><td class="num">369</td><td class="num">8,32%</td><td class="num">28,0 ₽</td><td class="num">85%</td><td class="num">10 332,00</td></tr>
+      <tr><td>грумминг</td><td class="num">3 101</td><td class="num">156</td><td class="num">5,03%</td><td class="num">66,8 ₽</td><td class="num">85%</td><td class="num">10 420,80</td></tr>
+      <tr><td>стрижка кошек</td><td class="num">1 040</td><td class="num">89</td><td class="num">8,56%</td><td class="num">27,9 ₽</td><td class="num">85%</td><td class="num">2 483,10</td></tr>
+      <tr><td>груминг салон</td><td class="num">3 476</td><td class="num">9</td><td class="num">0,26%</td><td class="num">63,9 ₽</td><td class="num">9%</td><td class="num">575,10</td></tr>
+      <tr><td>грумминг центр москва</td><td class="num">7</td><td class="num">2</td><td class="num">—</td><td class="num">31,8 ₽</td><td class="num">100%</td><td class="num">63,60</td></tr>
+      <tr class="total"><td>Итого, максимум</td><td class="num">53 235</td><td class="num">3 107</td><td class="num">5,84%</td><td class="num">40,66 ₽</td><td class="num"></td><td class="num">126 331,70</td></tr>
+      <tr class="trash"><td>зоо <span class="tag bad">исключаем</span></td><td class="num">14 898</td><td class="num">460</td><td class="num">3,09%</td><td class="num">20,2 ₽</td><td class="num">62%</td><td class="num">9 292,00</td></tr>
     </table>
-    <p class="note">Это потолок: до 3 107 переходов в месяц. Столько не покупаем — бюджет растёт вместе с планом записей (следующий слайд). «Зоо» не берём: по ней ищут зоомагазины и зоопарки. Источник: прогноз бюджета Директа, Москва, 19.12.2026, цены без НДС.</p>
+    <p class="note">CTR = клики / показы, посчитан по прогнозу. Лучше всего кликают по точным услугам: «стрижка кошек» и «стрижка собак» — больше 8%. «Груминг салон» почти не кликают из-за объёма трафика 9%: ставку надо поднять. Это потолок: до 3 107 переходов в месяц. Источник: прогноз бюджета Директа, Москва, 19.12.2026, цены без НДС.</p>
   </div>
 </section>
 
