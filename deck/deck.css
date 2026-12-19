@@ -133,5 +133,6 @@ tr.total td{font-weight:700;color:var(--teal);border-bottom:0}
 }
 /* компактная таблица ключевых слов */
 table.kw{font-size:13.5px}
-table.kw th,table.kw td{padding:7px 12px}
+table.kw th,table.kw td{padding:7px 12px;white-space:nowrap}
+@media(max-width:900px){table.kw th,table.kw td{white-space:normal}}
 table.kw tr.trash td{color:var(--muted)}
