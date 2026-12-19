@@ -45,6 +45,10 @@
 .sem li.est{color:var(--muted)}
 .sem li.est b{color:var(--muted);font-weight:400}
 .sem3 li{font-size:12.5px}
+.sem .minus{background:#fbf3ef}
+.sem .minus h3{color:var(--red)}
+.bars .r.muted{color:var(--muted)}
+.bars .r.muted b{color:var(--muted)}
 .calc{display:grid;gap:12px}
 .calc .row{display:grid;gap:12px}
 .calc .c{background:var(--soft);border-radius:18px;padding:14px 16px}
@@ -219,17 +223,20 @@ tr.trash .tag{text-decoration:none}
 <!-- 07 -->
 <section class="slide" data-title="SEO: спрос по группам" data-sec="Спрос и экономика">
   <div class="card">
-    <span class="eyebrow">seo · спрос в Москве</span>
-    <h2 class="s-title">SEO: спрос по группам</h2>
-    <div class="hero-num"><b>64 627</b><span>запросов в месяц в Москве по фразам кампании. Сумма запросов, а не число уникальных клиентов.</span></div>
+    <span class="eyebrow">seo · Яндекс Wordstat</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">SEO: спрос по группам</h2>
+    <div class="hero-num"><b>3 531</b><span>запрос в месяц со словом «грумминг» в Москве. Целевых из них — 1 496.</span></div>
     <div class="bars">
-      <div class="r"><span>Груминг: общие запросы</span><i style="width:100%"></i><b>40 165</b></div>
-      <div class="r"><span>Поиск мастера: «грумер»</span><i style="width:30.4%"></i><b>12 214</b></div>
-      <div class="r"><span>Салон</span><i style="width:14.3%"></i><b>5 761</b></div>
-      <div class="r"><span>Стрижка собак</span><i style="width:13%"></i><b>5 209</b></div>
-      <div class="r"><span>Стрижка кошек</span><i style="width:3.2%"></i><b>1 278</b></div>
+      <div class="r"><span>Рядом и в Москве</span><i style="width:100%"></i><b>484</b></div>
+      <div class="r"><span>Салон и запись</span><i style="width:99.4%"></i><b>481</b></div>
+      <div class="r"><span>Собаки и породы</span><i style="width:67.1%"></i><b>325</b></div>
+      <div class="r"><span>Кошки</span><i style="width:27.7%"></i><b>134</b></div>
+      <div class="r"><span>Цены</span><i style="width:14.9%"></i><b>72</b></div>
+      <div class="r muted"><span>Районы, Подмосковье, другие города</span><i style="width:100%;opacity:.35"></i><b>514</b></div>
+      <div class="r muted"><span>Названия других салонов</span><i style="width:68%;opacity:.35"></i><b>329</b></div>
+      <div class="r muted"><span>Нецелевые: психология, IT, курсы</span><i style="width:100%;opacity:.35"></i><b>511</b></div>
     </div>
-    <p class="small" style="margin-top:12px">Источник: прогноз бюджета Яндекс Директа, регион Москва, 19.12.2026 — «примерное количество запросов». Фраза «зоо» (64 072) не учитывается: она не про груминг.</p>
+    <p class="small" style="margin-top:12px">Источник: Яндекс Wordstat, «Запросы со словами: грумминг», Москва. Группы — сумма запросов из выгрузки (2 850); ещё 681 — мелкие запросы вне топа. По всем фразам кампании в Москве — 64 627 запросов (прогноз Директа).</p>
   </div>
 </section>
 
@@ -239,14 +246,14 @@ tr.trash .tag{text-decoration:none}
     <span class="eyebrow">seo · семантическое ядро</span>
     <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Поисковые запросы по группам</h2>
     <div class="sem sem3">
-      <div class="box"><h3>Груминг: общие · 40 165</h3><ul><li><span>груминг (без «салон»)</span><b>36 634</b></li><li><span>грумминг</span><b>3 531</b></li><li><span>груминг собак москва</span><b>2 100</b></li><li><span>груминг цены</span><b>1 700</b></li></ul></div>
-      <div class="box"><h3>Поиск мастера · 12 214</h3><ul><li><span>грумер</span><b>12 214</b></li><li><span>грумер москва</span><b>2 400</b></li><li><span>грумер рядом</span><b>1 100</b></li><li><span>грумер для кошек</span><b>600</b></li></ul></div>
-      <div class="box"><h3>Салон · 5 761</h3><ul><li><span>груминг салон</span><b>5 756</b></li><li><span>грумминг центр москва</span><b>5</b></li><li><span>груминг салон рядом</span><b>500</b></li><li><span>груминг басманный район</span><b>290</b></li></ul></div>
-      <div class="box"><h3>Стрижка собак · 5 209</h3><ul><li><span>стрижка собак</span><b>5 209</b></li><li><span>подстричь когти собаке</span><b>1 800</b></li><li><span>стрижка шпица</span><b>1 000</b></li><li><span>стрижка йорка</span><b>720</b></li></ul></div>
-      <div class="box"><h3>Стрижка кошек · 1 278</h3><ul><li><span>стрижка кошек</span><b>1 278</b></li><li><span>вычесать кошку</span><b>300</b></li><li><span>груминг кошек цены</span><b>140</b></li><li><span>стрижка кошки без наркоза</span><b>120</b></li></ul></div>
-      <div class="box"><h3>Вопросы · для статей</h3><ul><li><span>сколько стоит груминг собаки</span></li><li><span>как часто стричь шпица</span></li><li><span>можно ли стричь кошку летом</span></li><li><span>сколько длится груминг</span></li></ul></div>
+      <div class="box"><h3>Рядом и в Москве · 484</h3><ul><li><span>грумминг рядом</span><b>95</b></li><li><span>грумминг рядом со мной</span><b>64</b></li><li><span>грумминг в москве</span><b>54</b></li><li><span>грумминг салон рядом</span><b>48</b></li><li><span>грумминг отзывы</span><b>38</b></li></ul></div>
+      <div class="box"><h3>Салон и запись · 481</h3><ul><li><span>грумминг салон</span><b>372</b></li><li><span>грумминг записаться</span><b>15</b></li><li><span>онлайн грумминг</span><b>12</b></li><li><span>мастер грумминг</span><b>11</b></li><li><span>грумминг студия</span><b>10</b></li></ul></div>
+      <div class="box"><h3>Собаки и породы · 325</h3><ul><li><span>грумминг для собак</span><b>109</b></li><li><span>грумминг йорка</span><b>22</b></li><li><span>грумминг шпица</span><b>19</b></li><li><span>грумминг мальтипу</span><b>16</b></li><li><span>грумминг той пуделя</span><b>15</b></li></ul></div>
+      <div class="box"><h3>Кошки · 134</h3><ul><li><span>грумминг для кошек</span><b>62</b></li><li><span>грумминг кота</span><b>49</b></li><li><span>грумминг для кошек москва</span><b>10</b></li><li><span>грумминг мейн кунов</span><b>9</b></li></ul></div>
+      <div class="box"><h3>Цены · 72</h3><ul><li><span>сколько стоит грумминг</span><b>24</b></li><li><span>грумминг цена</span><b>22</b></li><li><span>грумминг стоимость</span><b>10</b></li><li><span>сколько стоит грумминг собаки</span><b>7</b></li></ul></div>
+      <div class="box minus"><h3>В минус-слова · 840</h3><ul><li><span>названия других салонов</span><b>329</b></li><li><span>психология, «для людей»</span><b>167</b></li><li><span>«как пишется», «что это»</span><b>92</b></li><li><span>курсы, обучение, работа</span><b>86</b></li><li><span>IT: «грумминг задач»</span><b>54</b></li></ul></div>
     </div>
-    <p class="small" style="margin-top:12px">Частотность в месяц по Москве. Первые строки групп — из прогноза Директа, остальные — длинные запросы для SEO-страниц, в 64 627 не входят.</p>
+    <p class="small" style="margin-top:12px">Яндекс Wordstat, Москва, запросы в месяц. Выводы: ищут «рядом» и «салон», цену — отдельно; запросов с Покровкой и Чистыми прудами в топе нет, поэтому SEO делаем на «рядом», «в центре» и породы.</p>
   </div>
 </section>
 
@@ -402,7 +409,7 @@ tr.trash .tag{text-decoration:none}
       <div class="sl"><a href="../index.html#prices">Цены на груминг</a><a href="../index.html#grooming-cats">Груминг кошек</a><a href="../index.html#taxi">Зоотакси</a><a href="../index.html#book">Записаться</a></div>
       <div class="ct">Покровка · м. Чистые пруды, Китай-город · +7 925 457-51-19</div>
     </div>
-    <p class="note">Ключевые фразы из прогноза: «груминг», «грумер», «стрижка собак», «стрижка кошек», «грумминг центр москва». Регион — Москва. Минус-слова: курсы, обучение, вакансии, зоомагазин.</p>
+    <p class="note">Ключевые фразы из прогноза: «груминг», «грумер», «стрижка собак», «стрижка кошек», «грумминг центр москва». Регион — Москва. Минус-слова из Wordstat: психология, курсы, обучение, работа, видео, ит, задач, как пишется, зоомагазин.</p>
   </div>
 </section>
 
