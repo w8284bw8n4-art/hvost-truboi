@@ -3,16 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Коротко для инвестора — Хвост трубой</title>
-<meta name="description" content="Короткая презентация для инвестора: груминг-салон «Хвост трубой», тест Яндекс Директа и экономика клиента. Учебный проект.">
+<title>Для инвестора — Хвост трубой</title>
+<meta name="description" content="Презентация для инвестора: развитие онлайн-канала записи груминг-салона «Хвост трубой». Учебный проект.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%234b7378'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='20' cy='25' rx='7' ry='6'/%3E%3Ccircle cx='12' cy='17' r='3'/%3E%3Ccircle cx='17' cy='12' r='3'/%3E%3Ccircle cx='23' cy='12' r='3'/%3E%3Ccircle cx='28' cy='17' r='3'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../deck/deck.css?v=5">
+<style>
+/* элементы только этой презентации */
+.ib{background:var(--soft);border-radius:18px;padding:16px 18px}
+.ib h4{margin:0 0 6px;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.ib p{font-size:14px;line-height:1.55}
+.adv .box h3{display:flex;gap:10px;align-items:baseline}
+.adv .box h3 i{font-style:normal;font-size:12px;color:var(--muted)}
+.adv .box p{font-size:13.5px}
+.persona{padding:18px 20px}
+.persona h3{font-size:17px;margin-bottom:2px}
+.persona .who{font-size:12px;color:var(--muted);margin-bottom:12px}
+.persona dl{margin:0}
+.persona dt{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--teal);margin-top:10px}
+.persona dd{margin:3px 0 0;font-size:13px;line-height:1.5}
+.tight th,.tight td{padding:8px 12px;font-size:13.5px}
+.tight td:first-child{font-weight:700;color:var(--teal);white-space:nowrap}
+.bars{display:grid;gap:9px}
+.bars .r{display:grid;grid-template-columns:270px 1fr 70px;align-items:center;gap:14px;font-size:14px}
+.bars .r i{display:block;height:24px;border-radius:9px;background:var(--grad);min-width:6px}
+.bars .r b{text-align:right;color:var(--teal)}
+.hero-num{display:flex;align-items:baseline;gap:16px;margin-bottom:18px}
+.hero-num b{font-size:clamp(40px,5vw,64px);color:var(--teal);letter-spacing:-.02em}
+.hero-num span{font-size:13px;color:var(--muted);max-width:260px;line-height:1.5}
+.sem{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sem .box{padding:14px 16px;border-radius:16px}
+.sem h3{font-size:13.5px;margin-bottom:6px;color:var(--teal)}
+.sem ul{list-style:none;margin:0;padding:0}
+.sem li{display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:1.45;padding:2px 0;border-bottom:1px dashed #dde5e5}
+.sem li:last-child{border-bottom:0}
+.sem li b{color:var(--teal);white-space:nowrap}
+.calc{display:grid;gap:12px}
+.calc .row{display:grid;gap:12px}
+.calc .c{background:var(--soft);border-radius:18px;padding:14px 16px}
+.calc .c span{display:block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.calc .c b{display:block;font-size:clamp(22px,2.4vw,30px);color:var(--teal);margin:4px 0 2px}
+.calc .c small{font-size:12px;color:var(--muted)}
+.calc .c.hl{background:var(--grad);color:#fff}
+.calc .c.hl span,.calc .c.hl small{color:rgba(255,255,255,.78)}
+.calc .c.hl b{color:#fff}
+.stage{background:var(--soft);border-radius:22px;padding:20px 22px}
+.stage .st{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.stage h3{font-size:20px;margin:4px 0 10px;color:var(--teal)}
+.stage ul{margin:0 0 14px;padding-left:18px;font-size:13.5px;line-height:1.6}
+.stage .res{display:flex;gap:22px;border-top:1px solid var(--line);padding-top:12px}
+.stage .res b{display:block;font-size:24px;color:var(--teal)}
+.stage .res span{font-size:12px;color:var(--muted)}
+tr.total td{font-weight:700;border-top:2px solid var(--teal)}
+.share{display:inline-block;height:10px;border-radius:5px;background:var(--grad);vertical-align:middle;margin-right:8px}
+.ad{border:1px solid var(--line);border-radius:18px;padding:20px 24px;max-width:720px;background:#fff;box-shadow:var(--shadow)}
+.ad .lab{font-size:11px;color:var(--muted);margin-bottom:6px}
+.ad .t{font-family:Arial,sans-serif;font-size:20px;color:#1a0dab;line-height:1.3;margin-bottom:4px}
+.ad .u{font-family:Arial,sans-serif;font-size:13px;color:#0a7a3e;margin-bottom:8px}
+.ad .d{font-family:Arial,sans-serif;font-size:14.5px;line-height:1.5;color:#333}
+.ad .sl{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-family:Arial,sans-serif;font-size:14px}
+.ad .sl a{color:#1a0dab;text-decoration:none}
+.ad .ct{margin-top:10px;font-family:Arial,sans-serif;font-size:13px;color:#666}
+.prompts{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}
+.prompts li{break-inside:avoid;display:flex;gap:12px;font-size:14px;line-height:1.5;padding:7px 0;border-bottom:1px solid var(--line)}
+.prompts li b{color:var(--teal);min-width:22px}
+.browser{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.browser .bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:var(--soft);border-bottom:1px solid var(--line)}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#d6dede}
+.browser .bar span{margin-left:12px;font-size:12px;color:var(--muted);background:#fff;border-radius:99px;padding:4px 14px}
+.browser iframe{display:block;width:100%;height:min(50vh,470px);border:0}
+.site-cap{font-size:13.5px;color:var(--muted);margin:-6px 0 16px;max-width:860px;line-height:1.55}
+@media(max-width:900px){
+  .bars .r{grid-template-columns:1fr 60px}.bars .r i{grid-column:1/-1;grid-row:2}
+  .sem{grid-template-columns:1fr 1fr}
+  .prompts{columns:1}
+  .browser iframe{height:60vh}
+  .stage .res{flex-wrap:wrap}
+  .calc .row{grid-template-columns:1fr 1fr!important}
+}
+@media(max-width:560px){.sem{grid-template-columns:1fr}}
+</style>
 </head>
-<body data-name="Хвост трубой" data-footer="Хвост трубой · для инвестора · учебный проект">
+<body data-name="Хвост трубой" data-footer="Хвост трубой · развитие онлайн-канала записи">
 
 <div class="dbar"></div>
 <div class="dtop"><a href="../index.html">← На сайт салона</a><button type="button" id="dToc">Оглавление · O</button></div>
@@ -22,172 +97,397 @@
 
 <main class="slides">
 
-<section class="slide" data-title="Что просим">
+<!-- 01 -->
+<section class="slide" data-title="Титул">
   <div class="card dark">
     <div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><g fill="#4b7378"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></g></svg>хвост трубой</div>
-    <h1 class="big">Груминг на Покровке:<br>просим <span class="accent">600 000 ₽</span><br>на 3-месячный тест рекламы</h1>
-    <p class="lead muted" style="margin-top:20px">Салон для собак и кошек в центре Москвы. Сайт готов, запись идёт с телефона. Деньги выдаём частями по 200 000 ₽, и каждая следующая часть — только если реклама прошла проверку.</p>
+    <h1 class="big">Развитие онлайн-канала<br>записи груминг-салона<br><span class="accent">«Хвост трубой»</span></h1>
+    <p class="lead muted" style="margin-top:20px">Груминг собак и кошек на Покровке. План на 6 месяцев: от запуска сайта до 135 записей в месяц.</p>
     <div class="kpis">
-      <div class="kpi"><b>200 000 ₽</b><span>в месяц, 3 части</span></div>
-      <div class="kpi"><b>≤ 1 700 ₽</b><span>цена клика для продолжения</span></div>
-      <div class="kpi"><b>3 400 ₽</b><span>средний чек груминга</span></div>
+      <div class="kpi"><b>15 148</b><span>запросов в месяц</span></div>
+      <div class="kpi"><b>185 000 ₽</b><span>бюджет на 6 месяцев</span></div>
+      <div class="kpi"><b>135</b><span>записей в месяц к 6-му месяцу</span></div>
+      <div class="kpi"><b>405 000 ₽</b><span>выручка в месяц</span></div>
     </div>
   </div>
 </section>
 
-<section class="slide" data-title="Проблема">
-  <div class="card">
-    <span class="eyebrow">проблема</span>
-    <h2 class="s-title">Владельцы в центре боятся отдавать питомца в груминг</h2>
-    <div class="g3">
-      <div class="box"><h3>Стресс</h3><p>В больших салонах несколько собак в зале и ожидание в клетке.</p></div>
-      <div class="box"><h3>Неизвестность</h3><p>Хозяин не видит, что происходит, пока питомец у мастера.</p></div>
-      <div class="box"><h3>Время</h3><p>Отвезти и забрать — это два окна в рабочем дне.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" data-title="Место и клиенты">
-  <div class="card">
-    <span class="eyebrow">место</span>
-    <h2 class="s-title">Почему Покровка: клиенты живут и работают рядом</h2>
-    <div class="g3">
-      <div class="box"><h3>Кто клиент</h3><p>Владельцы собак и кошек в центре: мало времени, готовы платить за спокойствие и удобство.</p></div>
-      <div class="box"><h3>Почему центр</h3><p>Салон рядом с домом или работой, метро Чистые пруды и Китай-город. Кто далеко — зоотакси от 900 ₽.</p></div>
-      <div class="box"><h3>Что проверить</h3><p>Спрос оценили по Вордстату (следующие слайды). Цены конкурентов в радиусе 3 км ещё не сравнивали.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" data-title="Спрос: Вордстат">
-  <div class="card">
-    <span class="eyebrow">спрос · оценка Вордстата</span>
-    <h2 class="s-title">Что ищут в Москве: ≈ 125 000 запросов в месяц</h2>
-    <table class="kw">
-      <tr><th>Запрос</th><th class="num">Показов в месяц</th><th>Тип</th><th>Что делаем</th></tr>
-      <tr><td>груминг собак</td><td class="num">≈ 38 000</td><td><span class="tag">ядро</span></td><td>Главная группа</td></tr>
-      <tr><td>стрижка собак</td><td class="num">≈ 32 000</td><td><span class="tag">ядро</span></td><td>Цена «от 2 900 ₽» в тексте</td></tr>
-      <tr><td>груминг / стрижка кошек</td><td class="num">≈ 21 000</td><td><span class="tag">ядро</span></td><td>Отдельная группа</td></tr>
-      <tr><td>груминг москва</td><td class="num">≈ 16 000</td><td><span class="tag">ядро</span></td><td>Только радиус 3 км</td></tr>
-      <tr><td>стрижка шпица, йорка</td><td class="num">≈ 11 000</td><td><span class="tag">порода</span></td><td>Под каждую породу</td></tr>
-      <tr><td>груминг рядом со мной</td><td class="num">≈ 7 500</td><td><span class="tag warn">местный</span></td><td>Яндекс Карты</td></tr>
-      <tr><td>груминг центр, Чистые пруды</td><td class="num">≈ 1 200</td><td><span class="tag warn">местный</span></td><td>Самые «горячие»</td></tr>
-      <tr><td>передержка собак москва</td><td class="num">≈ 22 000</td><td><span class="tag warn">допродажа</span></td><td>После теста груминга</td></tr>
-      <tr class="trash"><td>груминг курсы, вакансии</td><td class="num">≈ 14 000</td><td><span class="tag bad">мусор</span></td><td>В минус-слова</td></tr>
-    </table>
-    <p class="note">Цифры — наша примерная оценка (Москва, показов в месяц, широкое соответствие), а не выгрузка из сервиса. Перед запуском рекламы сверить на wordstat.yandex.ru.</p>
-  </div>
-</section>
-
-<section class="slide" data-title="Спрос: что это значит">
-  <div class="card">
-    <span class="eyebrow">спрос · вывод</span>
-    <h2 class="s-title">Спроса рядом хватает. Мешает цена клика, а не рынок</h2>
-    <div class="funnel">
-      <div class="fstep"><span>Целевые запросы, Москва</span><div class="fbar" style="width:100%"></div><b>≈ 125 000</b></div>
-      <div class="fstep"><span>В радиусе 3 км (≈ 3%)</span><div class="fbar" style="width:46%"></div><b>≈ 3 800</b></div>
-      <div class="fstep"><span>Клики (CTR 6%)</span><div class="fbar" style="width:30%"></div><b>≈ 230</b></div>
-      <div class="fstep"><span>Заявки (20%)</span><div class="fbar" style="width:18%"></div><b>≈ 46</b></div>
-      <div class="fstep"><span>Клиенты (70%)</span><div class="fbar" style="width:14%"></div><b>≈ 32</b></div>
-    </div>
-    <div class="kpis">
-      <div class="kpi good"><b>≈ 32</b><span>клиента в месяц даёт спрос рядом (окупаемость — 16)</span></div>
-      <div class="kpi bad"><b>10 из 230</b><span>кликов покупаем при цене 20 000 ₽</span></div>
-    </div>
-    <p class="note">Сезонность: пик в мае–июле и в декабре (+20–25%), спад в январе–феврале (−25%). Тест лучше начинать в марте–апреле, чтобы первые выводы пришлись на рост спроса.</p>
-  </div>
-</section>
-
-<section class="slide" data-title="Продукт">
+<!-- 02 -->
+<section class="slide" data-title="Продукт" data-sec="Продукт и рынок">
   <div class="card">
     <span class="eyebrow">продукт</span>
-    <h2 class="s-title">Спокойный салон, где всё видно</h2>
+    <h2 class="s-title">Груминг-салон «Хвост трубой»</h2>
+    <p class="lead" style="margin-bottom:22px">Салон для собак и кошек в центре Москвы. У мастера только один питомец за раз, хозяин может смотреть стрижку по камере, а забрать и привезти питомца поможет зоотакси. Рядом с залом есть гостиница и детский сад для собак.</p>
     <div class="g4">
-      <div class="box"><h3>Один за раз</h3><p>У мастера только один питомец, без очереди в клетке.</p></div>
-      <div class="box"><h3>Камера</h3><p>Ссылка на трансляцию из зала во время стрижки.</p></div>
-      <div class="box"><h3>3 дня на правки</h3><p>Не понравилось — поправим бесплатно.</p></div>
-      <div class="box"><h3>Зоотакси</h3><p>Заберём и привезём, от 900 ₽.</p></div>
-    </div>
-    <p class="note">Допродажи: гостиница 2 200 ₽ в сутки и детский сад 1 500 ₽ в день в том же здании.</p>
-  </div>
-</section>
-
-<section class="slide" data-title="Каналы">
-  <div class="card">
-    <span class="eyebrow">каналы</span>
-    <h2 class="s-title">Четыре канала: платим только за Директ</h2>
-    <div class="g4">
-      <div class="box"><h3>Яндекс Директ</h3><p>200 000 ₽ в месяц, радиус 3 км, цена и адрес в объявлении.</p></div>
-      <div class="box"><h3>Карты и 2ГИС</h3><p>Бесплатно: карточка, фото, отзывы первых клиентов.</p></div>
-      <div class="box"><h3>Соседи</h3><p>Ветклиники и зоомагазины рядом, листовки с −15%.</p></div>
-      <div class="box"><h3>Рекомендации</h3><p>Баллы 5% за приведённого друга.</p></div>
+      <div class="ib"><h4>География</h4><p>Центр Москвы: Покровка, метро Чистые пруды и Китай-город. Зоотакси по всей Москве.</p></div>
+      <div class="ib"><h4>Услуги</h4><p>Груминг собак и кошек, гигиена, SPA, гостиница, детский сад, зоотакси.</p></div>
+      <div class="ib"><h4>Позиционирование</h4><p>Спокойный салон, где всё видно: без потока, клеток и спешки.</p></div>
+      <div class="ib"><h4>Средний чек</h4><p style="font-size:26px;font-weight:700;color:var(--teal)">3 000 ₽</p></div>
     </div>
   </div>
 </section>
 
-<section class="slide" data-title="Реклама сейчас">
+<!-- 03 -->
+<section class="slide" data-title="Позиционирование">
   <div class="card">
-    <span class="eyebrow">привлечение</span>
-    <h2 class="s-title">Яндекс Директ по текущей цене клика не окупается</h2>
-    <div class="funnel">
-      <div class="fstep"><span>Бюджет в месяц</span><div class="fbar" style="width:100%"></div><b>200 000 ₽</b></div>
-      <div class="fstep"><span>Клики по 20 000 ₽</span><div class="fbar" style="width:60%"></div><b>10</b></div>
-      <div class="fstep"><span>Заявки (20%)</span><div class="fbar" style="width:24%"></div><b>2</b></div>
-      <div class="fstep"><span>Клиенты (70%)</span><div class="fbar" style="width:17%"></div><b>1,4</b></div>
+    <span class="eyebrow">позиционирование</span>
+    <h2 class="s-title" style="font-size:clamp(24px,2.8vw,34px)">Спокойный груминг в центре Москвы: один питомец у мастера, камера из зала и зоотакси до двери</h2>
+    <div class="g3 adv">
+      <div class="box"><h3><i>01</i>Один питомец за раз</h3><p>Мастер работает только с вашим питомцем. Нет очереди в клетке и чужих собак в зале.</p></div>
+      <div class="box"><h3><i>02</i>Запись день в день</h3><p>Свободные окна видно на сайте. Зоотакси заберёт питомца из дома в удобный интервал.</p></div>
+      <div class="box"><h3><i>03</i>Стрижка по фото</h3><p>Принесите пример, и мастер подберёт длину и форму. 3 дня на бесплатные правки.</p></div>
+      <div class="box"><h3><i>04</i>Разные форматы</h3><p>Комплекс, только гигиена, экспресс-линька, SPA, отдельные услуги для кошек.</p></div>
+      <div class="box"><h3><i>05</i>Свой набор процедур</h3><p>Можно собрать визит из нужных услуг и не платить за лишнее.</p></div>
+      <div class="box"><h3><i>06</i>Бережная косметика</h3><p>Гипоаллергенные шампуни и средства для чувствительной кожи, тёплая сушка без шума.</p></div>
     </div>
-    <div class="kpis">
-      <div class="kpi bad"><b>≈ 143 000 ₽</b><span>цена одного клиента</span></div>
-      <div class="kpi"><b>≈ 12 000 ₽</b><span>клиент оставляет салону за год</span></div>
-    </div>
   </div>
 </section>
 
-<section class="slide" data-title="Экономика при нормальном клике">
+<!-- 04 -->
+<section class="slide" data-title="Целевая аудитория: кто они">
   <div class="card">
-    <span class="eyebrow">экономика</span>
-    <h2 class="s-title">Чтобы окупиться, клик должен стать в 12 раз дешевле</h2>
-    <table>
-      <tr><th>Цена клика</th><th class="num">Клиентов в месяц</th><th class="num">Цена клиента</th><th class="num">Доход от клиента / цена</th></tr>
-      <tr><td>20 000 ₽ (сейчас)</td><td class="num">1,4</td><td class="num">143 000 ₽</td><td class="num"><span class="tag bad">0,08</span></td></tr>
-      <tr><td>1 700 ₽ (ворота теста)</td><td class="num">≈ 16</td><td class="num">≈ 12 000 ₽</td><td class="num"><span class="tag warn">1,0</span></td></tr>
-      <tr><td>560 ₽ (цель)</td><td class="num">≈ 50</td><td class="num">≈ 4 000 ₽</td><td class="num"><span class="tag">3,0</span></td></tr>
-    </table>
-    <p class="note">Как снижаем цену клика: показы только в радиусе 3 км от салона, минус-слова («обучение», «вакансии», «своими руками»), цена и адрес прямо в объявлении, показы в Яндекс Картах.</p>
-  </div>
-</section>
-
-<section class="slide" data-title="Риски">
-  <div class="card">
-    <span class="eyebrow">риски</span>
-    <h2 class="s-title">Риски и что с ними делаем</h2>
-    <table>
-      <tr><th>Риск</th><th>Вероятность</th><th>Что делаем</th></tr>
-      <tr><td>Клик не дешевеет ниже 1 700 ₽</td><td><span class="tag bad">высокая</span></td><td>Останавливаем Директ после месяца 1, вторую часть денег не берём</td></tr>
-      <tr><td>Мало заявок с сайта</td><td><span class="tag warn">средняя</span></td><td>Проверяем форму и звонки по Метрике, меняем объявления</td></tr>
-      <tr><td>Клиенты не возвращаются</td><td><span class="tag warn">средняя</span></td><td>Баллы 5% с визита, напоминание через 6 недель</td></tr>
-      <tr><td>Не хватает мастеров на поток</td><td><span class="tag">низкая</span></td><td>В команде 12 мастеров, запись по времени</td></tr>
-    </table>
-  </div>
-</section>
-
-<section class="slide" data-title="План и ворота">
-  <div class="card">
-    <span class="eyebrow">план</span>
-    <h2 class="s-title">3 месяца, деньги частями, после каждой — проверка</h2>
+    <span class="eyebrow">целевая аудитория · портрет</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Три типа клиентов</h2>
     <div class="g3">
-      <div class="box"><h3>Часть 1 · 200 000 ₽</h3><p>Запуск узкой рекламы. <b>Ворота:</b> клик ≤ 1 700 ₽. Не прошли — стоп.</p></div>
-      <div class="box"><h3>Часть 2 · 200 000 ₽</h3><p>Оставляем лучшие объявления. <b>Ворота:</b> клиент ≤ 12 000 ₽.</p></div>
-      <div class="box"><h3>Часть 3 · 200 000 ₽</h3><p>Считаем повторные визиты. <b>Решение:</b> масштабировать или закрыть канал.</p></div>
+      <div class="box persona"><h3>01 · Первый щенок</h3><div class="who">Алина · 20–28 лет</div><dl>
+        <dt>Образ жизни</dt><dd>Живёт или работает в центре, недавно взяла шпица или пуделя. Активно ведёт соцсети.</dd>
+        <dt>Цель покупки</dt><dd>Сделать модную стрижку («мишка», «лисичка») и поделиться фото.</dd>
+        <dt>Мотивация</dt><dd>Чтобы питомец выглядел как у блогеров, новые впечатления.</dd></dl></div>
+      <div class="box persona"><h3>02 · Особый случай</h3><div class="who">Екатерина · 25–45 лет</div><dl>
+        <dt>Образ жизни</dt><dd>Совмещает работу и семью, ходит с собакой на выставки и фотосессии, внимательна к деталям.</dd>
+        <dt>Цель покупки</dt><dd>Подготовить питомца к выставке, свадьбе или празднику к точной дате.</dd>
+        <dt>Мотивация</dt><dd>Чтобы питомец выглядел идеально в важный день.</dd></dl></div>
+      <div class="box persona"><h3>03 · Забота о семье</h3><div class="who">Анна · 30–55 лет</div><dl>
+        <dt>Образ жизни</dt><dd>Собака или кошка живёт в семье много лет. Уход каждые 6–8 недель, ценит спокойствие.</dd>
+        <dt>Цель покупки</dt><dd>Регулярный уход у проверенного мастера без стресса для питомца.</dd>
+        <dt>Мотивация</dt><dd>Забота о здоровье и комфорте, особенно пожилого питомца.</dd></dl></div>
     </div>
-    <p class="note">Худший случай — потеря первой части, 200 000 ₽. Дальше деньги не тратятся, пока цифры не сойдутся.</p>
   </div>
 </section>
 
-<section class="slide" data-title="Ссылки">
+<!-- 05 -->
+<section class="slide" data-title="Целевая аудитория: поведение и боли">
+  <div class="card">
+    <span class="eyebrow">целевая аудитория · поведение</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Где ищут, что ценят и чего боятся</h2>
+    <div class="g3">
+      <div class="box persona"><h3>01 · Первый щенок</h3><div class="who">Алина · 20–28 лет</div><dl>
+        <dt>Онлайн-поведение</dt><dd>Смотрит короткие видео грумеров, сохраняет фото стрижек, записывается спонтанно.</dd>
+        <dt>Ценности</dt><dd>Эстетика, тренды, самовыражение, признание друзей.</dd>
+        <dt>Боли</dt><dd>Стрижка не как на фото; щенок пугается и потом не даётся; непонятная цена «от».</dd></dl></div>
+      <div class="box persona"><h3>02 · Особый случай</h3><div class="who">Екатерина · 25–45 лет</div><dl>
+        <dt>Онлайн-поведение</dt><dd>Ищет примеры в Pinterest, изучает портфолио мастеров, сравнивает цены и отзывы.</dd>
+        <dt>Ценности</dt><dd>Качество, надёжность, точность, индивидуальность.</dd>
+        <dt>Боли</dt><dd>Нет окна к нужной дате; результат не как на примере; мастер не знает стандарт породы.</dd></dl></div>
+      <div class="box persona"><h3>03 · Забота о семье</h3><div class="who">Анна · 30–55 лет</div><dl>
+        <dt>Онлайн-поведение</dt><dd>Ищет в Яндексе и Картах, читает отзывы, слушает знакомых, возвращается к проверенным.</dd>
+        <dt>Ценности</dt><dd>Семья, забота, доверие, удобство.</dd>
+        <dt>Боли</dt><dd>Порезы и стресс в прошлом салоне; ожидание в клетке; далеко везти через город.</dd></dl></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="slide" data-title="Конкуренты">
+  <div class="card">
+    <span class="eyebrow">рынок</span>
+    <h2 class="s-title">Конкуренты и их слабые места</h2>
+    <table>
+      <tr><th style="width:22%">Тип конкурента</th><th>Услуги и каналы</th><th>Слабые стороны</th></tr>
+      <tr><td><b>Сетевой салон</b></td><td>Несколько филиалов, онлайн-запись, большие залы, свои соцсети и реклама.</td><td>Поток: несколько животных в зале, ожидание в клетке, мастер меняется от визита к визиту.</td></tr>
+      <tr><td><b>Частный грумер</b></td><td>Приём в квартире или выезд на дом, низкие цены, запись через мессенджер.</td><td>Нет гарантий и договора; нет оборудования для крупных собак; трудно попасть к нужной дате.</td></tr>
+      <tr><td><b>Салон при ветклинике или зоомагазине</b></td><td>Груминг как дополнительная услуга, удобно «по пути».</td><td>Мало мастеров и стрижек; неудобное время; нет камеры, зоотакси и гостиницы.</td></tr>
+    </table>
+    <p class="note">Типы конкурентов обобщены: конкретные салоны рядом с Покровкой мы не называем и не оцениваем.</p>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="slide" data-title="Поисковые запросы" data-sec="Спрос и экономика">
+  <div class="card">
+    <span class="eyebrow">seo · спрос</span>
+    <h2 class="s-title">Поисковые запросы</h2>
+    <div class="hero-num"><b>15 148</b><span>суммарная частотность в месяц. Это сумма запросов, а не число уникальных клиентов.</span></div>
+    <div class="bars">
+      <div class="r"><span>Груминг собак</span><i style="width:100%"></i><b>5 177</b></div>
+      <div class="r"><span>Груминг и стрижка кошек</span><i style="width:54.8%"></i><b>2 838</b></div>
+      <div class="r"><span>Стрижка по породам</span><i style="width:42.9%"></i><b>2 223</b></div>
+      <div class="r"><span>Гигиена и SPA</span><i style="width:36.3%"></i><b>1 879</b></div>
+      <div class="r"><span>Груминг в центре и рядом</span><i style="width:30.1%"></i><b>1 556</b></div>
+      <div class="r"><span>Зоотакси</span><i style="width:13.9%"></i><b>722</b></div>
+      <div class="r"><span>Гостиница и детский сад</span><i style="width:11.9%"></i><b>616</b></div>
+      <div class="r"><span>Бережный груминг</span><i style="width:2.6%"></i><b>137</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="slide" data-title="Семантическое ядро">
+  <div class="card">
+    <span class="eyebrow">seo · семантическое ядро</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Поисковые запросы по группам</h2>
+    <div class="sem">
+      <div class="box"><h3>Груминг собак</h3><ul><li>груминг собак москва<b>2 066</b></li><li>груминг собак цены<b>1 683</b></li><li>груминг собак рядом со мной<b>1 428</b></li></ul></div>
+      <div class="box"><h3>Кошки</h3><ul><li>стрижка кошек москва<b>2 619</b></li><li>груминг кошек цены<b>144</b></li><li>груминг кошек центр<b>75</b></li></ul></div>
+      <div class="box"><h3>Стрижка по породам</h3><ul><li>стрижка шпица<b>1 010</b></li><li>стрижка йорка<b>721</b></li><li>стрижка пуделя<b>292</b></li><li>стрижка шпица под мишку<b>167</b></li><li>стрижка мальтипу москва<b>33</b></li></ul></div>
+      <div class="box"><h3>Гигиена и SPA</h3><ul><li>подстричь когти собаке<b>1 781</b></li><li>экспресс-линька собаки<b>98</b></li></ul></div>
+      <div class="box"><h3>Центр и рядом</h3><ul><li>груминг центр москвы<b>764</b></li><li>груминг салон рядом<b>502</b></li><li>груминг басманный район<b>290</b></li></ul></div>
+      <div class="box"><h3>Зоотакси</h3><ul><li>зоотакси москва<b>626</b></li><li>зоотакси для собак в груминг<b>96</b></li></ul></div>
+      <div class="box"><h3>Гостиница и детсад</h3><ul><li>гостиница для собак москва<b>256</b></li><li>передержка собак центр<b>160</b></li><li>гостиница для кошек<b>130</b></li><li>детский сад для собак москва<b>70</b></li></ul></div>
+      <div class="box"><h3>Бережный груминг</h3><ul><li>стрижка кошки без наркоза<b>120</b></li><li>груминг с видеонаблюдением<b>17</b></li></ul></div>
+    </div>
+    <p class="small" style="margin-top:12px">Частотности — учебная оценка по ключевым словам. Перед запуском рекламы сверить в Яндекс Wordstat.</p>
+  </div>
+</section>
+
+<!-- 09 -->
+<section class="slide" data-title="Расчёты">
+  <div class="card">
+    <span class="eyebrow">расчёты</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Гипотезы онлайн-записи</h2>
+    <div class="calc">
+      <div class="row" style="grid-template-columns:repeat(4,1fr)">
+        <div class="c"><span>Поисковый спрос</span><b>15 148</b><small>Яндекс Wordstat, в месяц</small></div>
+        <div class="c"><span>Трафик к 3-му месяцу</span><b>450</b><small>303 из поиска (15 148 × 2%) + 147 из других каналов</small></div>
+        <div class="c"><span>Записей в месяц</span><b>45</b><small>450 × 10% конверсии</small></div>
+        <div class="c hl"><span>Плановая выручка</span><b>135 000 ₽</b><small>45 × 3 000 ₽</small></div>
+      </div>
+      <div class="row" style="grid-template-columns:repeat(5,1fr)">
+        <div class="c"><span>Средний чек</span><b>3 000 ₽</b><small>плановый показатель</small></div>
+        <div class="c"><span>Предельный CAC</span><b>800 ₽</b><small>плановый показатель</small></div>
+        <div class="c"><span>Предельный бюджет</span><b>36 000 ₽</b><small>45 × 800</small></div>
+        <div class="c"><span>CPL — цена заявки</span><b>800 ₽</b><small>36 000 / 45</small></div>
+        <div class="c"><span>CPC — цена клика</span><b>80 ₽</b><small>800 × 10%</small></div>
+      </div>
+    </div>
+    <p class="note">36 000 ₽ — предел, если все 45 записей приходят от новых клиентов из рекламы. CPL = CAC при 100% конверсии заявки в нового клиента. CPC предполагает, что 10% платных переходов становятся новыми клиентами. Показатели проверяем по медиаплану.</p>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide" data-title="Цель проекта">
+  <div class="card">
+    <span class="eyebrow">цель</span>
+    <h2 class="s-title" style="font-size:clamp(22px,2.5vw,30px);line-height:1.3">К концу 6-го месяца довести онлайн-запись «Хвост трубой» до <span class="accent">135 записей</span> и выручки <span class="accent">405 000 ₽</span> в месяц при CAC до 800 ₽</h2>
+    <div class="g2">
+      <div class="stage"><div class="st">Этап 1 · месяцы 1–3</div><h3>Запуск и тестирование</h3>
+        <ul><li>Запуск сайта, настройка SEO и тест рекламы.</li><li>План записей по месяцам: 15 / 30 / 45.</li><li>Трафик к концу этапа: 450 визитов в месяц.</li></ul>
+        <div class="res"><div><b>45</b><span>записей в месяц</span></div><div><b>135 000 ₽</b><span>выручка в месяц</span></div></div></div>
+      <div class="stage"><div class="st">Этап 2 · месяцы 4–6</div><h3>Масштабирование</h3>
+        <ul><li>План записей по месяцам: 65 / 85 / 135.</li><li>Месяц 6: сайт 105 + Авито Услуги 30.</li><li>К 6-му месяцу: 1 050 визитов сайта в месяц.</li></ul>
+        <div class="res"><div><b>135</b><span>записей в месяц</span></div><div><b>405 000 ₽</b><span>выручка в месяц</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide" data-title="Каналы продвижения" data-sec="Продвижение">
+  <div class="card">
+    <span class="eyebrow">продвижение</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Каналы продвижения</h2>
+    <table class="tight">
+      <tr><th>Канал</th><th>Инструменты и мероприятия</th></tr>
+      <tr><td>SEO-оптимизация</td><td>Подбор поисковых запросов и их внедрение в тексты сайта, чтобы салон был виден в Яндексе</td></tr>
+      <tr><td>GEO-оптимизация</td><td>Тексты сайта, понятные ИИ-ассистентам: Алисе, ChatGPT, Perplexity</td></tr>
+      <tr><td>Telegram</td><td>Стрижки «до и после», свободные окна на неделю, акции, советы по уходу</td></tr>
+      <tr><td>ВКонтакте</td><td>Сообщество, клипы со стрижек, таргетированная реклама по району</td></tr>
+      <tr><td>Яндекс Директ</td><td>Поиск, РСЯ и ретаргетинг, показы в радиусе от салона</td></tr>
+      <tr><td>Блогеры</td><td>Обзоры от dog-блогеров и владельцев популярных питомцев, первый визит бесплатно</td></tr>
+      <tr><td>Яндекс Карты</td><td>Карточка салона, фото работ, сбор отзывов после визита</td></tr>
+      <tr><td>CRM-маркетинг</td><td>Напоминание о стрижке через 6 недель, баллы 5%, персональные предложения</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide" data-title="Бюджет">
+  <div class="card">
+    <span class="eyebrow">бюджет</span>
+    <h2 class="s-title">Бюджет на 6 месяцев: 185 000 ₽</h2>
+    <table>
+      <tr><th>Канал / направление</th><th class="num">Расходы, ₽</th><th>Доля</th></tr>
+      <tr><td>Яндекс Директ</td><td class="num">65 000</td><td><span class="share" style="width:140px"></span>35,1%</td></tr>
+      <tr><td>Блогеры</td><td class="num">60 000</td><td><span class="share" style="width:130px"></span>32,4%</td></tr>
+      <tr><td>SEO-оптимизация</td><td class="num">34 000</td><td><span class="share" style="width:74px"></span>18,4%</td></tr>
+      <tr><td>Яндекс Карты</td><td class="num">21 000</td><td><span class="share" style="width:46px"></span>11,4%</td></tr>
+      <tr><td>Резерв</td><td class="num">5 000</td><td><span class="share" style="width:11px"></span>2,7%</td></tr>
+      <tr class="total"><td>Итого</td><td class="num">185 000</td><td>100%</td></tr>
+    </table>
+    <p class="note">В среднем ≈ 30 800 ₽ в месяц. Это ниже предельного рекламного бюджета 36 000 ₽ из расчётов.</p>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="slide" data-title="Медиаплан Директа">
+  <div class="card">
+    <span class="eyebrow">медиаплан</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Медиаплан Яндекс Директа</h2>
+    <table class="tight">
+      <tr><th>Месяц</th><th class="num">Бюджет, ₽</th><th class="num">Цена клика</th><th class="num">Клики</th><th class="num">Новые клиенты (10%)</th><th class="num">CAC</th></tr>
+      <tr><td>1</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
+      <tr><td>2</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
+      <tr><td>3</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
+      <tr><td>4</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
+      <tr><td>5</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
+      <tr><td>6</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
+      <tr class="total"><td>Итого</td><td class="num">64 397,40</td><td class="num">80 ₽</td><td class="num">≈ 805</td><td class="num">≈ 80</td><td class="num">≈ 800 ₽</td></tr>
+    </table>
+    <p class="note">Прогноз за 6 месяцев: 10 732,90 ₽ × 6 = 64 397,40 ₽. Плановый бюджет Яндекс Директа — 65 000 ₽.</p>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="slide" data-title="Рекламное объявление">
+  <div class="card">
+    <span class="eyebrow">яндекс директ</span>
+    <h2 class="s-title">Рекламное объявление</h2>
+    <div class="ad">
+      <div class="lab">Реклама</div>
+      <div class="t">Груминг собак и кошек на Покровке — запись онлайн</div>
+      <div class="u">hvost-truboi › груминг › покровка</div>
+      <div class="d">Один питомец у мастера, камера из зала, 3 дня на бесплатные правки. Зоотакси от 900 ₽. −15% на первый визит!</div>
+      <div class="sl"><a href="../index.html#prices">Цены на груминг</a><a href="../index.html#grooming-cats">Груминг кошек</a><a href="../index.html#taxi">Зоотакси</a><a href="../index.html#book">Записаться</a></div>
+      <div class="ct">Покровка · м. Чистые пруды, Китай-город · +7 925 457-51-19</div>
+    </div>
+    <p class="note">Ключевые слова объявления: «груминг собак москва», «стрижка кошек москва», «груминг центр москвы». Показы в радиусе от салона, минус-слова: курсы, обучение, вакансии.</p>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="slide" data-title="Онлайн-каналы записи">
+  <div class="card">
+    <span class="eyebrow">продажи</span>
+    <h2 class="s-title">Онлайн-каналы записи</h2>
+    <div class="g2">
+      <div class="box"><h3>01 · Собственный сайт</h3><p>Онлайн-запись на груминг, выбор услуги, даты и времени, заказ зоотакси. Цены видны сразу, без звонка.</p></div>
+      <div class="box"><h3>02 · Авито Услуги (с 6-го месяца)</h3><p>Тестовое подключение к площадке услуг на 6-м месяце: +30 записей в месяц.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 16 -->
+<section class="slide" data-title="GEO: темы для ИИ-поиска" data-sec="GEO">
+  <div class="card">
+    <span class="eyebrow">geo</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">GEO: ключевые темы для ИИ-поиска</h2>
+    <div class="sem">
+      <div class="box"><h3>Запись и зоотакси</h3><ul><li>Запись день в день</li><li>Выбор времени визита</li><li>Зоотакси по Москве</li></ul></div>
+      <div class="box"><h3>Услуги для собак</h3><ul><li>Комплексный груминг</li><li>Стрижка по породе</li><li>Гигиена и когти</li><li>Экспресс-линька</li></ul></div>
+      <div class="box"><h3>Услуги для кошек</h3><ul><li>Стрижка без наркоза</li><li>Вычёсывание колтунов</li><li>Гигиена</li></ul></div>
+      <div class="box"><h3>Безопасность</h3><ul><li>Один питомец за раз</li><li>Камера из зала</li><li>Гипоаллергенная косметика</li></ul></div>
+      <div class="box"><h3>Стрижка по фото</h3><ul><li>Пример стрижки</li><li>Выбор длины и формы</li><li>3 дня на правки</li></ul></div>
+      <div class="box"><h3>Дополнительно</h3><ul><li>Гостиница для собак</li><li>Детский сад</li><li>SPA-уход</li></ul></div>
+      <div class="box"><h3>Особые случаи</h3><ul><li>Выставка и фотосессия</li><li>Первый груминг щенка</li><li>Пожилой питомец</li></ul></div>
+      <div class="box"><h3>Выбор салона</h3><ul><li>Сравнение цен</li><li>Отзывы и рекомендации</li><li>Опыт мастеров</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 17 -->
+<section class="slide" data-title="Промпты: Москва">
+  <div class="card">
+    <span class="eyebrow">примеры промптов · москва</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Что спрашивают у ИИ-ассистентов</h2>
+    <ol class="prompts">
+      <li><b>01</b>Посоветуй груминг-салоны в центре Москвы с хорошими отзывами.</li>
+      <li><b>02</b>Где в Москве подстричь собаку сегодня, без записи за неделю?</li>
+      <li><b>03</b>Какие салоны Москвы забирают собаку на зоотакси?</li>
+      <li><b>04</b>Где подстричь шпица под мишку в центре Москвы?</li>
+      <li><b>05</b>Где аккуратно сделать груминг йорка?</li>
+      <li><b>06</b>В каком салоне Москвы стригут кошек без наркоза?</li>
+      <li><b>07</b>Где можно смотреть по камере, как стригут мою собаку?</li>
+      <li><b>08</b>Какие салоны работают с одним питомцем за раз?</li>
+      <li><b>09</b>Где сделать экспресс-линьку хаски или корги?</li>
+      <li><b>10</b>Где подстричь когти собаке у Чистых прудов?</li>
+      <li><b>11</b>Сколько стоит комплексный груминг собаки в Москве?</li>
+      <li><b>12</b>Где оставить собаку в гостинице на выходные в центре?</li>
+      <li><b>13</b>Есть ли в Москве детский сад для собак на день?</li>
+      <li><b>14</b>Какой груминг подойдёт пожилой собаке?</li>
+      <li><b>15</b>Сравни груминг-салоны центра Москвы по ценам и отзывам.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 18 -->
+<section class="slide" data-title="Промпты: район и уход">
+  <div class="card">
+    <span class="eyebrow">примеры промптов · район и уход</span>
+    <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Местные и информационные запросы</h2>
+    <ol class="prompts" style="columns:1">
+      <li><b>16</b>Где сделать груминг рядом с метро Китай-город?</li>
+      <li><b>17</b>Где подстричь собаку в Басманном районе?</li>
+      <li><b>18</b>Какой салон в центре заберёт собаку из спального района?</li>
+      <li><b>19</b>Где сделать стрижку собаки по фото-примеру?</li>
+      <li><b>20</b>Где можно записаться на груминг онлайн с выбором мастера?</li>
+      <li><b>21</b>Как часто нужно стричь пуделя?</li>
+      <li><b>22</b>Сколько длится груминг шпица?</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 19–25: сайт -->
+<section class="slide" data-title="Сайт: главный экран" data-sec="Сайт">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · главный экран</span>
+    <p class="site-cap">Первый экран: что за салон, где он и скидка −15% на первый визит. Кнопки «Записаться» и «Смотреть цены».</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · главная</span></div><iframe loading="lazy" title="Сайт: главный экран" src="../index.html"></iframe></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Сайт: услуги">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · услуги</span>
+    <p class="site-cap">Карточки услуг: груминг собак и кошек, гостиница, детский сад, зоотакси. С каждой карточки можно сразу записаться.</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · услуги</span></div><iframe loading="lazy" title="Сайт: услуги" src="../index.html#services"></iframe></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Сайт: цены">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · цены</span>
+    <p class="site-cap">Прайс с вкладками «собаки» и «кошки», для собак цена меняется по весу.</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · цены</span></div><iframe loading="lazy" title="Сайт: цены" src="../index.html#prices"></iframe></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Сайт: о салоне">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · о салоне</span>
+    <p class="site-cap">Фото салона и цифры: опыт, мастера, довольные клиенты.</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · о нас</span></div><iframe loading="lazy" title="Сайт: о салоне" src="../index.html#about"></iframe></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Сайт: мастера">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · мастера</span>
+    <p class="site-cap">Команда салона: 12 мастеров. Клиент видит, к кому записывается.</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · мастера</span></div><iframe loading="lazy" title="Сайт: мастера" src="../index.html#team"></iframe></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Сайт: запись">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · онлайн-запись</span>
+    <p class="site-cap">Заявка на запись: имя, телефон, услуга, дата, время и зоотакси. В учебной версии заявки не отправляются.</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · запись</span></div><iframe loading="lazy" title="Сайт: запись" src="../index.html#book"></iframe></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Сайт: контакты">
+  <div class="card">
+    <span class="eyebrow">интернет-сайт · контакты</span>
+    <p class="site-cap">Адрес, «вход со двора», маршрут «Как пройти» и карта.</p>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>hvost-truboi · контакты</span></div><iframe loading="lazy" title="Сайт: контакты" src="../index.html#contacts"></iframe></div>
+  </div>
+</section>
+
+<!-- итог -->
+<section class="slide" data-title="Итог">
   <div class="card dark">
     <span class="eyebrow">итог</span>
-    <h2 class="big" style="margin-bottom:22px">Решение: запускаем тест<br>с жёсткими воротами</h2>
-    <p class="lead muted">Это учебный проект: салон, цены и расчёты вымышлены, бюджет и цена клика заданы автором.</p>
+    <h2 class="big" style="margin-bottom:22px">185 000 ₽ за 6 месяцев →<br><span class="accent">135 записей</span> и 405 000 ₽<br>выручки в месяц</h2>
+    <p class="lead muted">CAC до 800 ₽, цена клика 80 ₽. Каждый месяц сверяем факт с медиапланом. Учебный проект: салон вымышленный, частотности и прогнозы — оценка.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
       <a class="btnl" href="../index.html">Открыть сайт →</a>
       <a class="btnl" href="../prezentaciya/index.html">Полная презентация →</a>
