@@ -28,7 +28,7 @@
 .tight th,.tight td{padding:8px 12px;font-size:13.5px}
 .tight td:first-child{font-weight:700;color:var(--teal);white-space:nowrap}
 .bars{display:grid;gap:9px}
-.bars .r{display:grid;grid-template-columns:270px 1fr 70px;align-items:center;gap:14px;font-size:14px}
+.bars .r{display:grid;grid-template-columns:330px 1fr 70px;align-items:center;gap:14px;font-size:14px}
 .bars .r i{display:block;height:24px;border-radius:9px;background:var(--grad);min-width:6px}
 .bars .r b{text-align:right;color:var(--teal)}
 .hero-num{display:flex;align-items:baseline;gap:16px;margin-bottom:18px}
@@ -302,6 +302,22 @@ tr.trash .tag{text-decoration:none}
       <tr><td>Плохой</td><td class="num">3%</td><td class="num">≈ 32</td><td class="num"><span class="tag bad">≈ 1 355 ₽</span></td><td class="num">3 500 &gt; 3 107</td><td class="num">не хватит трафика</td></tr>
     </table>
     <p class="note">Конверсию в запись по прогнозу Директа посчитать нельзя — она станет известна только в Метрике после запуска. План выдерживает падение до 5%: трафика хватает, клиент ≈ 813 ₽ всё ещё окупается первым визитом (≈ 1 530 ₽ салону). Ниже 5% — подключаем другие каналы.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Конверсия: минимальные пороги">
+  <div class="card">
+    <span class="eyebrow">расчёты · конверсия</span>
+    <h2 class="s-title" style="font-size:clamp(24px,2.8vw,34px)">Какая конверсия нужна, чтобы план работал</h2>
+    <p class="lead muted" style="margin-bottom:18px">Настоящую конверсию покажет Метрика после запуска. Но по цене клика 40,66 ₽ из прогноза Директа уже видно, ниже какого уровня она падать не должна.</p>
+    <div class="bars">
+      <div class="r"><span>План</span><i style="width:100%"></i><b>10%</b></div>
+      <div class="r"><span>Клиент не дороже 800 ₽ · 40,66 / 800</span><i style="width:51%"></i><b>5,1%</b></div>
+      <div class="r"><span>Хватит трафика на 105 записей · 105 / 3 107</span><i style="width:34%"></i><b>3,4%</b></div>
+      <div class="r"><span>Окупает первый визит · 40,66 / 1 530</span><i style="width:27%"></i><b>2,7%</b></div>
+      <div class="r"><span>Окупает год клиента · 40,66 / 10 500</span><i style="width:4%"></i><b>0,4%</b></div>
+    </div>
+    <p class="note">Запас двукратный: план 10%, а предел 800 ₽ держится до 5,1%. Даже при 3% первый визит окупает рекламу. Как проверить: 1–2 недели рекламы на бюджете 1-го месяца (≈ 6 000 ₽), цель «отправка заявки» в Метрике, заявки делим на клики.</p>
   </div>
 </section>
 
