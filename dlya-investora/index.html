@@ -83,6 +83,12 @@ tr.total td{font-weight:700;border-top:2px solid var(--teal)}
   .browser iframe{height:60vh}
   .stage .res{flex-wrap:wrap}
   .calc .row{grid-template-columns:1fr 1fr!important}
+  table{display:block;overflow-x:auto}
+  th,td,.tight th,.tight td{padding:7px 6px;font-size:12.5px}
+  .tight td:first-child{white-space:normal}
+  .share{display:none}
+  .mp th:nth-child(3),.mp td:nth-child(3),.mp th:nth-child(6),.mp td:nth-child(6){display:none}
+  .browser iframe{height:52vh}
 }
 @media(max-width:560px){.sem{grid-template-columns:1fr}}
 </style>
@@ -322,7 +328,7 @@ tr.total td{font-weight:700;border-top:2px solid var(--teal)}
   <div class="card">
     <span class="eyebrow">медиаплан</span>
     <h2 class="s-title" style="font-size:clamp(26px,3vw,38px)">Медиаплан Яндекс Директа</h2>
-    <table class="tight">
+    <table class="tight mp">
       <tr><th>Месяц</th><th class="num">Бюджет, ₽</th><th class="num">Цена клика</th><th class="num">Клики</th><th class="num">Новые клиенты (10%)</th><th class="num">CAC</th></tr>
       <tr><td>1</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
       <tr><td>2</td><td class="num">10 732,90</td><td class="num">80 ₽</td><td class="num">≈ 134</td><td class="num">≈ 13</td><td class="num">≈ 800 ₽</td></tr>
